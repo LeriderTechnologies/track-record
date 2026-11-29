@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-11-29 01:47 UTC",
+ "as_of": "2026-11-29 02:47 UTC",
  "ledger_date": "2026-11-29",
  "books": [
   {
@@ -462,7 +462,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -3.01,
+    "ret_pct": -3.0,
     "max_dd_pct": -31.94,
     "end": "2026-11-29"
    },
@@ -474,16 +474,16 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -3.01%, max drawdown -31.94%.",
+    "Bitcoin buy-and-hold over the same days: -3.00%, max drawdown -31.94%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 62,
    "start": "2026-06-25",
    "end": "2026-11-29",
    "days": 158,
-   "ret_pct": 129.94,
+   "ret_pct": 130.1,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -14.17,
+   "ret_30d_pct": -14.11,
    "sharpe": 2.62,
    "sortino": 5.46,
    "calmar": null,
@@ -1285,8 +1285,8 @@
     ],
     [
      "2026-11-29",
-     129.94,
-     -27.33
+     130.1,
+     -27.28
     ]
    ]
   },
@@ -2433,11 +2433,11 @@
    "ongoing": true,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 27,
+   "trades": 28,
    "start": "2026-11-01",
    "end": "2026-11-28",
    "days": 28,
-   "ret_pct": 0.58,
+   "ret_pct": 1.07,
    "max_dd_pct": -1.85,
    "ret_30d_pct": null,
    "sharpe": null,
@@ -2446,8 +2446,8 @@
    "sample": null,
    "best_day_pct": 1.08,
    "worst_day_pct": -1.0,
-   "win_rate_pct": 44.4,
-   "profit_factor": 1.11,
+   "win_rate_pct": 46.4,
+   "profit_factor": 1.2,
    "curve": [
     [
      "2026-10-31",
@@ -2591,8 +2591,8 @@
     ],
     [
      "2026-11-28",
-     0.58,
-     -1.85
+     1.07,
+     -1.37
     ]
    ]
   },
