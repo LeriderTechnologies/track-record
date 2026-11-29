@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-11-29 10:47 UTC",
+ "as_of": "2026-11-29 11:47 UTC",
  "ledger_date": "2026-11-29",
  "books": [
   {
@@ -462,8 +462,8 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -3.98,
-    "max_dd_pct": -32.3,
+    "ret_pct": -4.2,
+    "max_dd_pct": -32.45,
     "end": "2026-11-29"
    },
    "codename": "Onyx",
@@ -474,18 +474,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -3.98%, max drawdown -32.30%.",
+    "Bitcoin buy-and-hold over the same days: -4.20%, max drawdown -32.45%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 62,
    "start": "2026-06-25",
    "end": "2026-11-29",
    "days": 158,
-   "ret_pct": 127.91,
+   "ret_pct": 129.42,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -14.93,
-   "sharpe": 2.6,
-   "sortino": 5.41,
+   "ret_30d_pct": -14.36,
+   "sharpe": 2.62,
+   "sortino": 5.45,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1285,8 +1285,8 @@
     ],
     [
      "2026-11-29",
-     127.91,
-     -27.97
+     129.42,
+     -27.49
     ]
    ]
   },
