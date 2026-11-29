@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-11-29 00:47 UTC",
+ "as_of": "2026-11-29 01:47 UTC",
  "ledger_date": "2026-11-29",
  "books": [
   {
@@ -18,11 +18,11 @@
    "ongoing": true,
    "basis": "Account equity, open positions included.",
    "notes": [],
-   "trades": 18,
+   "trades": 19,
    "start": "2026-11-10",
-   "end": "2026-11-27",
-   "days": 18,
-   "ret_pct": -2.0,
+   "end": "2026-11-28",
+   "days": 19,
+   "ret_pct": -0.03,
    "max_dd_pct": -5.34,
    "ret_30d_pct": null,
    "sharpe": null,
@@ -31,8 +31,8 @@
    "sample": null,
    "best_day_pct": 2.92,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 50.0,
-   "profit_factor": 0.84,
+   "win_rate_pct": 52.6,
+   "profit_factor": 1.02,
    "curve": [
     [
      "2026-11-09",
@@ -128,6 +128,11 @@
      "2026-11-27",
      -2.0,
      -5.34
+    ],
+    [
+     "2026-11-28",
+     -0.03,
+     -3.43
     ]
    ]
   },
@@ -457,9 +462,9 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -2.79,
+    "ret_pct": -3.01,
     "max_dd_pct": -31.94,
-    "end": "2026-11-28"
+    "end": "2026-11-29"
    },
    "codename": "Onyx",
    "market": "Bitcoin",
@@ -469,16 +474,16 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -2.79%, max drawdown -31.94%.",
+    "Bitcoin buy-and-hold over the same days: -3.01%, max drawdown -31.94%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 62,
    "start": "2026-06-25",
    "end": "2026-11-29",
    "days": 158,
-   "ret_pct": 129.96,
+   "ret_pct": 129.94,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -14.16,
+   "ret_30d_pct": -14.17,
    "sharpe": 2.62,
    "sortino": 5.46,
    "calmar": null,
@@ -1280,8 +1285,8 @@
     ],
     [
      "2026-11-29",
-     129.96,
-     -27.32
+     129.94,
+     -27.33
     ]
    ]
   },
