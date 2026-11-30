@@ -3225,12 +3225,162 @@
      -1.72
     ]
    ]
+  },
+  {
+   "id": "agate",
+   "part": "all",
+   "benchmark": null,
+   "codename": "Agate",
+   "market": "Currencies",
+   "name": "Agate (Currencies)",
+   "label": "paper",
+   "money": "none",
+   "ongoing": true,
+   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
+   "notes": [],
+   "trades": 10,
+   "start": "2026-11-19",
+   "end": "2026-11-30",
+   "days": 8,
+   "ret_pct": 0.8,
+   "max_dd_pct": -0.1,
+   "ret_30d_pct": null,
+   "sharpe": null,
+   "sortino": null,
+   "calmar": null,
+   "sample": null,
+   "best_day_pct": 0.32,
+   "worst_day_pct": -0.1,
+   "win_rate_pct": 60.0,
+   "profit_factor": 5.19,
+   "curve": [
+    [
+     "2026-11-18",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-11-19",
+     -0.03,
+     -0.03
+    ],
+    [
+     "2026-11-20",
+     0.05,
+     0.0
+    ],
+    [
+     "2026-11-23",
+     0.04,
+     -0.02
+    ],
+    [
+     "2026-11-24",
+     0.1,
+     0.0
+    ],
+    [
+     "2026-11-25",
+     0.28,
+     0.0
+    ],
+    [
+     "2026-11-26",
+     0.58,
+     0.0
+    ],
+    [
+     "2026-11-27",
+     0.9,
+     0.0
+    ],
+    [
+     "2026-11-30",
+     0.8,
+     -0.1
+    ]
+   ]
+  },
+  {
+   "id": "pearl",
+   "part": "all",
+   "benchmark": null,
+   "codename": "Pearl",
+   "market": "Currencies",
+   "name": "Pearl (Currencies)",
+   "label": "paper",
+   "money": "none",
+   "ongoing": true,
+   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
+   "notes": [],
+   "trades": 10,
+   "start": "2026-11-19",
+   "end": "2026-11-30",
+   "days": 8,
+   "ret_pct": 0.33,
+   "max_dd_pct": -0.31,
+   "ret_30d_pct": null,
+   "sharpe": null,
+   "sortino": null,
+   "calmar": null,
+   "sample": null,
+   "best_day_pct": 0.23,
+   "worst_day_pct": -0.31,
+   "win_rate_pct": 70.0,
+   "profit_factor": 1.92,
+   "curve": [
+    [
+     "2026-11-18",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-11-19",
+     0.07,
+     0.0
+    ],
+    [
+     "2026-11-20",
+     -0.25,
+     -0.31
+    ],
+    [
+     "2026-11-23",
+     -0.15,
+     -0.21
+    ],
+    [
+     "2026-11-24",
+     -0.15,
+     -0.22
+    ],
+    [
+     "2026-11-25",
+     0.04,
+     -0.03
+    ],
+    [
+     "2026-11-26",
+     0.11,
+     0.0
+    ],
+    [
+     "2026-11-27",
+     0.34,
+     0.0
+    ],
+    [
+     "2026-11-30",
+     0.33,
+     -0.01
+    ]
+   ]
   }
  ],
- "books_shown": 12,
+ "books_shown": 14,
  "tally": {
-  "shown": 12,
-  "up": 9,
+  "shown": 14,
+  "up": 11,
   "down": 3,
   "flat": 0,
   "no_figure": 0
