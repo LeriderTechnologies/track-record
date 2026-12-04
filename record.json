@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-04 17:47 UTC",
+ "as_of": "2026-12-04 19:47 UTC",
  "ledger_date": "2026-12-04",
  "books": [
   {
@@ -3417,15 +3417,15 @@
    "start": "2026-11-27",
    "end": "2026-12-04",
    "days": 6,
-   "ret_pct": -4.58,
-   "max_dd_pct": -5.4,
+   "ret_pct": -6.11,
+   "max_dd_pct": -6.92,
    "ret_30d_pct": null,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
    "best_day_pct": 0.97,
-   "worst_day_pct": -2.71,
+   "worst_day_pct": -3.22,
    "win_rate_pct": 55.6,
    "profit_factor": 0.53,
    "curve": [
@@ -3461,8 +3461,8 @@
     ],
     [
      "2026-12-04",
-     -4.58,
-     -5.4
+     -6.11,
+     -6.92
     ]
    ]
   },
@@ -3482,8 +3482,8 @@
    "start": "2026-11-19",
    "end": "2026-12-04",
    "days": 12,
-   "ret_pct": 0.81,
-   "max_dd_pct": -0.18,
+   "ret_pct": 0.79,
+   "max_dd_pct": -0.2,
    "ret_30d_pct": null,
    "sharpe": null,
    "sortino": null,
@@ -3492,7 +3492,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.14,
    "win_rate_pct": 50.0,
-   "profit_factor": 3.17,
+   "profit_factor": 3.04,
    "curve": [
     [
      "2026-11-18",
@@ -3556,8 +3556,8 @@
     ],
     [
      "2026-12-04",
-     0.81,
-     -0.18
+     0.79,
+     -0.2
     ]
    ]
   },
@@ -3577,7 +3577,7 @@
    "start": "2026-11-19",
    "end": "2026-12-04",
    "days": 12,
-   "ret_pct": 0.21,
+   "ret_pct": 0.18,
    "max_dd_pct": -0.31,
    "ret_30d_pct": null,
    "sharpe": null,
@@ -3587,7 +3587,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.31,
    "win_rate_pct": 57.1,
-   "profit_factor": 1.35,
+   "profit_factor": 1.29,
    "curve": [
     [
      "2026-11-18",
@@ -3651,8 +3651,8 @@
     ],
     [
      "2026-12-04",
-     0.21,
-     -0.23
+     0.18,
+     -0.26
     ]
    ]
   }
