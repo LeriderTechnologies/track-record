@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-04 23:47 UTC",
+ "as_of": "2026-12-05 01:47 UTC",
  "ledger_date": "2026-12-05",
  "books": [
   {
@@ -18,21 +18,21 @@
    "ongoing": true,
    "basis": "Account equity, open positions included.",
    "notes": [],
-   "trades": 24,
+   "trades": 25,
    "start": "2026-11-10",
-   "end": "2026-12-03",
-   "days": 24,
-   "ret_pct": -3.31,
+   "end": "2026-12-04",
+   "days": 25,
+   "ret_pct": 3.87,
    "max_dd_pct": -6.6,
    "ret_30d_pct": null,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
-   "best_day_pct": 2.92,
+   "best_day_pct": 7.43,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 45.8,
-   "profit_factor": 0.79,
+   "win_rate_pct": 48.0,
+   "profit_factor": 1.29,
    "curve": [
     [
      "2026-11-09",
@@ -158,6 +158,11 @@
      "2026-12-03",
      -3.31,
      -6.6
+    ],
+    [
+     "2026-12-04",
+     3.87,
+     0.0
     ]
    ]
   },
@@ -512,8 +517,8 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -24.66,
-    "max_dd_pct": -46.87,
+    "ret_pct": -25.51,
+    "max_dd_pct": -47.47,
     "end": "2026-12-04"
    },
    "codename": "Onyx",
@@ -524,7 +529,7 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -24.66%, max drawdown -46.87%.",
+    "Bitcoin buy-and-hold over the same days: -25.51%, max drawdown -47.47%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 63,
@@ -1370,8 +1375,8 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -44.05,
-    "max_dd_pct": -45.28,
+    "ret_pct": -44.68,
+    "max_dd_pct": -45.89,
     "end": "2026-12-04"
    },
    "codename": "Garnet",
@@ -1382,7 +1387,7 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -44.05%, max drawdown -45.28%.",
+    "Bitcoin buy-and-hold over the same days: -44.68%, max drawdown -45.89%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 10,
@@ -1670,21 +1675,21 @@
    "ongoing": true,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 46,
+   "trades": 47,
    "start": "2026-10-20",
-   "end": "2026-12-04",
-   "days": 46,
-   "ret_pct": 1.09,
+   "end": "2026-12-05",
+   "days": 47,
+   "ret_pct": 4.91,
    "max_dd_pct": -3.22,
-   "ret_30d_pct": -1.11,
-   "sharpe": 0.67,
+   "ret_30d_pct": 1.88,
+   "sharpe": 2.19,
    "sortino": null,
    "calmar": null,
    "sample": "short",
-   "best_day_pct": 1.66,
+   "best_day_pct": 3.78,
    "worst_day_pct": -1.68,
-   "win_rate_pct": 50.0,
-   "profit_factor": 1.09,
+   "win_rate_pct": 51.1,
+   "profit_factor": 1.38,
    "curve": [
     [
      "2026-10-19",
@@ -1920,6 +1925,11 @@
      "2026-12-04",
      1.09,
      -3.22
+    ],
+    [
+     "2026-12-05",
+     4.91,
+     0.0
     ]
    ]
   },
@@ -3448,10 +3458,70 @@
   },
   {
    "id": "marble",
-   "part": "all",
+   "part": "live",
+   "benchmark": null,
+   "codename": "Marble",
+   "market": "US stocks",
    "name": "Marble (US stocks)",
-   "missing": true,
-   "money": "own"
+   "label": "live",
+   "money": "own",
+   "ongoing": false,
+   "basis": "Per-trade return on the capital this book uses, compounded. Not a whole-account return.",
+   "notes": [
+    "Live until 2026-12-04, then paused."
+   ],
+   "trades": 20,
+   "start": "2026-11-27",
+   "end": "2026-12-04",
+   "days": 6,
+   "ret_pct": -4.33,
+   "max_dd_pct": -5.15,
+   "ret_30d_pct": null,
+   "sharpe": null,
+   "sortino": null,
+   "calmar": null,
+   "sample": null,
+   "best_day_pct": 0.97,
+   "worst_day_pct": -2.71,
+   "win_rate_pct": 50.0,
+   "profit_factor": 0.45,
+   "curve": [
+    [
+     "2026-11-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-11-27",
+     0.87,
+     0.0
+    ],
+    [
+     "2026-11-30",
+     -1.21,
+     -2.06
+    ],
+    [
+     "2026-12-01",
+     -3.89,
+     -4.72
+    ],
+    [
+     "2026-12-02",
+     -3.93,
+     -4.76
+    ],
+    [
+     "2026-12-03",
+     -2.99,
+     -3.83
+    ],
+    [
+     "2026-12-04",
+     -4.33,
+     -5.15
+    ]
+   ]
   },
   {
    "id": "agate",
@@ -3647,10 +3717,10 @@
  "books_shown": 14,
  "tally": {
   "shown": 14,
-  "up": 9,
+  "up": 10,
   "down": 4,
   "flat": 0,
-  "no_figure": 1
+  "no_figure": 0
  },
  "stock_cohort": {
   "start": "2026-10-26",
@@ -3778,8 +3848,14 @@
   {
    "date": "2026-12-04",
    "side": "cash",
-   "sized_ret_pct": null,
+   "sized_ret_pct": 0.0,
    "url": "https://x.com/ModelvsMarketAI/status/2128645465142911119"
+  },
+  {
+   "date": "2026-12-05",
+   "side": "cash",
+   "sized_ret_pct": null,
+   "url": "https://x.com/ModelvsMarketAI/status/2129007853230854168"
   }
  ],
  "posted_weekly": [
