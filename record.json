@@ -3,8 +3,8 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-05 21:47 UTC",
- "ledger_date": "2026-12-05",
+ "as_of": "2026-12-05 23:47 UTC",
+ "ledger_date": "2026-12-06",
  "books": [
   {
    "id": "cobalt",
@@ -517,9 +517,9 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -25.51,
-    "max_dd_pct": -47.47,
-    "end": "2026-12-04"
+    "ret_pct": -29.76,
+    "max_dd_pct": -50.47,
+    "end": "2026-12-05"
    },
    "codename": "Onyx",
    "market": "Bitcoin",
@@ -529,18 +529,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -25.51%, max drawdown -47.47%.",
+    "Bitcoin buy-and-hold over the same days: -29.76%, max drawdown -50.47%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 63,
    "start": "2026-06-25",
-   "end": "2026-12-04",
-   "days": 163,
+   "end": "2026-12-05",
+   "days": 164,
    "ret_pct": 159.4,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -1.14,
-   "sharpe": 2.86,
-   "sortino": 6.07,
+   "ret_30d_pct": 13.92,
+   "sharpe": 2.85,
+   "sortino": 6.05,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1367,6 +1367,11 @@
      "2026-12-04",
      159.4,
      -18.02
+    ],
+    [
+     "2026-12-05",
+     159.4,
+     -18.02
     ]
    ]
   },
@@ -1375,9 +1380,9 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -44.68,
-    "max_dd_pct": -45.89,
-    "end": "2026-12-04"
+    "ret_pct": -47.84,
+    "max_dd_pct": -48.99,
+    "end": "2026-12-05"
    },
    "codename": "Garnet",
    "market": "Bitcoin",
@@ -1387,17 +1392,17 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -44.68%, max drawdown -45.89%.",
+    "Bitcoin buy-and-hold over the same days: -47.84%, max drawdown -48.99%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 10,
    "start": "2026-10-16",
-   "end": "2026-12-04",
-   "days": 50,
+   "end": "2026-12-05",
+   "days": 51,
    "ret_pct": 13.38,
    "max_dd_pct": -0.33,
    "ret_30d_pct": 8.25,
-   "sharpe": 5.59,
+   "sharpe": 5.53,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1658,6 +1663,11 @@
     ],
     [
      "2026-12-04",
+     13.38,
+     0.0
+    ],
+    [
+     "2026-12-05",
      13.38,
      0.0
     ]
@@ -2675,12 +2685,12 @@
    "notes": [],
    "trades": 34,
    "start": "2026-11-01",
-   "end": "2026-12-04",
-   "days": 34,
+   "end": "2026-12-05",
+   "days": 35,
    "ret_pct": -0.99,
    "max_dd_pct": -3.97,
-   "ret_30d_pct": -2.27,
-   "sharpe": -0.85,
+   "ret_30d_pct": -2.72,
+   "sharpe": -0.84,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2861,6 +2871,11 @@
     ],
     [
      "2026-12-04",
+     -0.99,
+     -3.38
+    ],
+    [
+     "2026-12-05",
      -0.99,
      -3.38
     ]
