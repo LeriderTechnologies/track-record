@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-06 13:47 UTC",
+ "as_of": "2026-12-06 15:47 UTC",
  "ledger_date": "2026-12-06",
  "books": [
   {
@@ -522,7 +522,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -23.88,
+    "ret_pct": -24.7,
     "max_dd_pct": -50.27,
     "end": "2026-12-06"
    },
@@ -534,7 +534,7 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -23.88%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -24.70%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 64,
@@ -1390,7 +1390,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -43.47,
+    "ret_pct": -44.08,
     "max_dd_pct": -48.77,
     "end": "2026-12-06"
    },
@@ -1402,22 +1402,22 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -43.47%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -44.08%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 11,
    "start": "2026-10-16",
    "end": "2026-12-06",
    "days": 52,
-   "ret_pct": 11.92,
-   "max_dd_pct": -1.29,
-   "ret_30d_pct": 6.85,
-   "sharpe": 4.77,
+   "ret_pct": 11.56,
+   "max_dd_pct": -1.61,
+   "ret_30d_pct": 6.5,
+   "sharpe": 4.58,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 4.5,
-   "worst_day_pct": -1.29,
+   "worst_day_pct": -1.61,
    "win_rate_pct": 72.7,
    "profit_factor": 6.24,
    "curve": [
@@ -1683,8 +1683,8 @@
     ],
     [
      "2026-12-06",
-     11.92,
-     -1.29
+     11.56,
+     -1.61
     ]
    ]
   },
