@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-05 23:47 UTC",
+ "as_of": "2026-12-06 01:47 UTC",
  "ledger_date": "2026-12-06",
  "books": [
   {
@@ -18,11 +18,11 @@
    "ongoing": true,
    "basis": "Account equity, open positions included.",
    "notes": [],
-   "trades": 25,
+   "trades": 26,
    "start": "2026-11-10",
-   "end": "2026-12-04",
-   "days": 25,
-   "ret_pct": 3.87,
+   "end": "2026-12-05",
+   "days": 26,
+   "ret_pct": 4.42,
    "max_dd_pct": -6.6,
    "ret_30d_pct": null,
    "sharpe": null,
@@ -31,8 +31,8 @@
    "sample": null,
    "best_day_pct": 7.43,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 48.0,
-   "profit_factor": 1.29,
+   "win_rate_pct": 50.0,
+   "profit_factor": 1.33,
    "curve": [
     [
      "2026-11-09",
@@ -162,6 +162,11 @@
     [
      "2026-12-04",
      3.87,
+     0.0
+    ],
+    [
+     "2026-12-05",
+     4.42,
      0.0
     ]
    ]
@@ -517,9 +522,9 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -29.76,
-    "max_dd_pct": -50.47,
-    "end": "2026-12-05"
+    "ret_pct": -29.4,
+    "max_dd_pct": -50.27,
+    "end": "2026-12-06"
    },
    "codename": "Onyx",
    "market": "Bitcoin",
@@ -529,18 +534,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -29.76%, max drawdown -50.47%.",
+    "Bitcoin buy-and-hold over the same days: -29.40%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 63,
    "start": "2026-06-25",
-   "end": "2026-12-05",
-   "days": 164,
-   "ret_pct": 159.4,
+   "end": "2026-12-06",
+   "days": 165,
+   "ret_pct": 157.99,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 13.92,
-   "sharpe": 2.85,
-   "sortino": 6.05,
+   "ret_30d_pct": 14.19,
+   "sharpe": 2.83,
+   "sortino": 6.0,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1372,6 +1377,11 @@
      "2026-12-05",
      159.4,
      -18.02
+    ],
+    [
+     "2026-12-06",
+     157.99,
+     -18.46
     ]
    ]
   },
@@ -1380,8 +1390,8 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -47.84,
-    "max_dd_pct": -48.99,
+    "ret_pct": -47.62,
+    "max_dd_pct": -48.77,
     "end": "2026-12-05"
    },
    "codename": "Garnet",
@@ -1392,7 +1402,7 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -47.84%, max drawdown -48.99%.",
+    "Bitcoin buy-and-hold over the same days: -47.62%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 10,
@@ -1685,21 +1695,21 @@
    "ongoing": true,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 47,
+   "trades": 48,
    "start": "2026-10-20",
-   "end": "2026-12-05",
-   "days": 47,
-   "ret_pct": 4.91,
+   "end": "2026-12-06",
+   "days": 48,
+   "ret_pct": 4.79,
    "max_dd_pct": -3.22,
-   "ret_30d_pct": 1.88,
-   "sharpe": 2.19,
+   "ret_30d_pct": 0.33,
+   "sharpe": 2.12,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 3.78,
    "worst_day_pct": -1.68,
-   "win_rate_pct": 51.1,
-   "profit_factor": 1.38,
+   "win_rate_pct": 50.0,
+   "profit_factor": 1.37,
    "curve": [
     [
      "2026-10-19",
@@ -1940,6 +1950,11 @@
      "2026-12-05",
      4.91,
      0.0
+    ],
+    [
+     "2026-12-06",
+     4.79,
+     -0.11
     ]
    ]
   },
@@ -3869,8 +3884,14 @@
   {
    "date": "2026-12-05",
    "side": "cash",
-   "sized_ret_pct": null,
+   "sized_ret_pct": 0.0,
    "url": "https://x.com/ModelvsMarketAI/status/2129007853230854168"
+  },
+  {
+   "date": "2026-12-06",
+   "side": "short",
+   "sized_ret_pct": null,
+   "url": "https://x.com/ModelvsMarketAI/status/2129370240056263133"
   }
  ],
  "posted_weekly": [
