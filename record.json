@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-10 21:52 UTC",
+ "as_of": "2026-12-10 22:47 UTC",
  "ledger_date": "2026-12-10",
  "books": [
   {
@@ -557,7 +557,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -22.5,
+    "ret_pct": -22.46,
     "max_dd_pct": -50.27,
     "end": "2026-12-10"
    },
@@ -569,18 +569,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -22.50%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -22.46%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 65,
    "start": "2026-06-25",
    "end": "2026-12-10",
    "days": 169,
-   "ret_pct": 136.67,
+   "ret_pct": 137.87,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 8.49,
-   "sharpe": 2.54,
-   "sortino": 5.17,
+   "ret_30d_pct": 9.03,
+   "sharpe": 2.55,
+   "sortino": 5.19,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1435,8 +1435,8 @@
     ],
     [
      "2026-12-10",
-     136.67,
-     -25.2
+     137.87,
+     -24.82
     ]
    ]
   },
@@ -1445,7 +1445,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -42.44,
+    "ret_pct": -42.42,
     "max_dd_pct": -48.77,
     "end": "2026-12-10"
    },
@@ -1457,17 +1457,17 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -42.44%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -42.42%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 12,
    "start": "2026-10-16",
    "end": "2026-12-10",
    "days": 56,
-   "ret_pct": 10.8,
+   "ret_pct": 10.93,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 5.78,
-   "sharpe": 3.82,
+   "ret_30d_pct": 5.9,
+   "sharpe": 3.85,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1758,8 +1758,8 @@
     ],
     [
      "2026-12-10",
-     10.8,
-     -2.28
+     10.93,
+     -2.17
     ]
    ]
   },
@@ -3527,9 +3527,9 @@
    "start": "2026-11-03",
    "end": "2026-12-09",
    "days": 27,
-   "ret_pct": 11.19,
+   "ret_pct": 11.03,
    "max_dd_pct": -9.6,
-   "ret_30d_pct": -0.06,
+   "ret_30d_pct": -0.21,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -3537,7 +3537,7 @@
    "best_day_pct": 11.46,
    "worst_day_pct": -7.35,
    "win_rate_pct": 54.5,
-   "profit_factor": 1.69,
+   "profit_factor": 1.68,
    "curve": [
     [
      "2026-11-02",
@@ -3676,8 +3676,8 @@
     ],
     [
      "2026-12-09",
-     11.19,
-     -5.79
+     11.03,
+     -5.93
     ]
    ]
   },
