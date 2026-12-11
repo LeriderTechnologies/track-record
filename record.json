@@ -3,8 +3,8 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-11 22:47 UTC",
- "ledger_date": "2026-12-11",
+ "as_of": "2026-12-11 23:47 UTC",
+ "ledger_date": "2026-12-12",
  "books": [
   {
    "id": "cobalt",
@@ -476,8 +476,8 @@
    ],
    "trades": 0,
    "start": "2026-11-23",
-   "end": "2026-12-10",
-   "days": 13,
+   "end": "2026-12-11",
+   "days": 14,
    "ret_pct": 0.0,
    "max_dd_pct": 0.0,
    "ret_30d_pct": null,
@@ -559,6 +559,11 @@
      "2026-12-10",
      0.0,
      0.0
+    ],
+    [
+     "2026-12-11",
+     0.0,
+     0.0
     ]
    ]
   },
@@ -567,7 +572,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -23.49,
+    "ret_pct": -23.41,
     "max_dd_pct": -50.27,
     "end": "2026-12-11"
    },
@@ -579,18 +584,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -23.49%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -23.41%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 65,
    "start": "2026-06-25",
    "end": "2026-12-11",
    "days": 170,
-   "ret_pct": 138.79,
+   "ret_pct": 138.07,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 9.45,
-   "sharpe": 2.55,
-   "sortino": 5.2,
+   "ret_30d_pct": 9.12,
+   "sharpe": 2.54,
+   "sortino": 5.18,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1450,8 +1455,8 @@
     ],
     [
      "2026-12-11",
-     138.79,
-     -24.53
+     138.07,
+     -24.76
     ]
    ]
   },
@@ -1460,7 +1465,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -43.18,
+    "ret_pct": -43.12,
     "max_dd_pct": -48.77,
     "end": "2026-12-11"
    },
@@ -1472,7 +1477,7 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -43.18%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -43.12%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 13,
@@ -2099,12 +2104,12 @@
    ],
    "trades": 32,
    "start": "2026-10-26",
-   "end": "2026-12-10",
-   "days": 33,
+   "end": "2026-12-11",
+   "days": 34,
    "ret_pct": 1.52,
    "max_dd_pct": -9.01,
-   "ret_30d_pct": 0.47,
-   "sharpe": 0.57,
+   "ret_30d_pct": -1.54,
+   "sharpe": 0.56,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2282,6 +2287,11 @@
      "2026-12-10",
      1.52,
      -6.74
+    ],
+    [
+     "2026-12-11",
+     1.52,
+     -6.74
     ]
    ]
   },
@@ -2301,12 +2311,12 @@
    ],
    "trades": 32,
    "start": "2026-10-26",
-   "end": "2026-12-10",
-   "days": 33,
+   "end": "2026-12-11",
+   "days": 34,
    "ret_pct": -2.12,
    "max_dd_pct": -8.73,
-   "ret_30d_pct": -1.72,
-   "sharpe": -0.75,
+   "ret_30d_pct": -3.23,
+   "sharpe": -0.74,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2484,6 +2494,11 @@
      "2026-12-10",
      -2.12,
      -4.51
+    ],
+    [
+     "2026-12-11",
+     -2.12,
+     -4.51
     ]
    ]
   },
@@ -2503,11 +2518,11 @@
    ],
    "trades": 32,
    "start": "2026-10-26",
-   "end": "2026-12-10",
-   "days": 33,
+   "end": "2026-12-11",
+   "days": 34,
    "ret_pct": -1.35,
    "max_dd_pct": -17.06,
-   "ret_30d_pct": -7.38,
+   "ret_30d_pct": -9.4,
    "sharpe": -0.08,
    "sortino": null,
    "calmar": null,
@@ -2686,6 +2701,11 @@
      "2026-12-10",
      -1.35,
      -9.4
+    ],
+    [
+     "2026-12-11",
+     -1.35,
+     -9.4
     ]
    ]
   },
@@ -2705,12 +2725,12 @@
    ],
    "trades": 32,
    "start": "2026-10-26",
-   "end": "2026-12-10",
-   "days": 33,
+   "end": "2026-12-11",
+   "days": 34,
    "ret_pct": 10.83,
    "max_dd_pct": -12.59,
-   "ret_30d_pct": 2.5,
-   "sharpe": 2.08,
+   "ret_30d_pct": -0.64,
+   "sharpe": 2.05,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2888,6 +2908,11 @@
      "2026-12-10",
      10.83,
      -2.73
+    ],
+    [
+     "2026-12-11",
+     10.83,
+     -2.73
     ]
    ]
   },
@@ -2905,12 +2930,12 @@
    "notes": [],
    "trades": 40,
    "start": "2026-11-01",
-   "end": "2026-12-10",
-   "days": 40,
+   "end": "2026-12-11",
+   "days": 41,
    "ret_pct": -2.71,
    "max_dd_pct": -5.06,
-   "ret_30d_pct": -3.65,
-   "sharpe": -2.15,
+   "ret_30d_pct": -4.37,
+   "sharpe": -2.12,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -3121,6 +3146,11 @@
     ],
     [
      "2026-12-10",
+     -2.71,
+     -5.06
+    ],
+    [
+     "2026-12-11",
      -2.71,
      -5.06
     ]
@@ -3575,8 +3605,8 @@
    ],
    "trades": 11,
    "start": "2026-11-03",
-   "end": "2026-12-10",
-   "days": 28,
+   "end": "2026-12-11",
+   "days": 29,
    "ret_pct": 11.03,
    "max_dd_pct": -9.6,
    "ret_30d_pct": -0.21,
@@ -3733,6 +3763,11 @@
      "2026-12-10",
      11.03,
      -5.93
+    ],
+    [
+     "2026-12-11",
+     11.03,
+     -5.93
     ]
    ]
   },
@@ -3748,12 +3783,12 @@
    "ongoing": false,
    "basis": "Per-trade return on the capital this book uses, compounded. Not a whole-account return.",
    "notes": [
-    "Live until 2026-12-10, then paused."
+    "Live until 2026-12-11, then paused."
    ],
    "trades": 20,
    "start": "2026-11-27",
-   "end": "2026-12-10",
-   "days": 10,
+   "end": "2026-12-11",
+   "days": 11,
    "ret_pct": -4.33,
    "max_dd_pct": -5.15,
    "ret_30d_pct": null,
@@ -3818,6 +3853,11 @@
     ],
     [
      "2026-12-10",
+     -4.33,
+     -5.15
+    ],
+    [
+     "2026-12-11",
      -4.33,
      -5.15
     ]
