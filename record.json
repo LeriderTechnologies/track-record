@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-11 10:47 UTC",
+ "as_of": "2026-12-11 11:47 UTC",
  "ledger_date": "2026-12-11",
  "books": [
   {
@@ -567,7 +567,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -23.27,
+    "ret_pct": -23.31,
     "max_dd_pct": -50.27,
     "end": "2026-12-11"
    },
@@ -579,18 +579,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -23.27%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -23.31%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 65,
    "start": "2026-06-25",
    "end": "2026-12-11",
    "days": 170,
-   "ret_pct": 138.71,
+   "ret_pct": 138.37,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 9.42,
+   "ret_30d_pct": 9.26,
    "sharpe": 2.55,
-   "sortino": 5.2,
+   "sortino": 5.19,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1450,8 +1450,8 @@
     ],
     [
      "2026-12-11",
-     138.71,
-     -24.56
+     138.37,
+     -24.67
     ]
    ]
   },
@@ -1460,7 +1460,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -43.02,
+    "ret_pct": -43.05,
     "max_dd_pct": -48.77,
     "end": "2026-12-11"
    },
@@ -1472,17 +1472,17 @@
    "ongoing": true,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -43.02%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -43.05%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 12,
    "start": "2026-10-16",
    "end": "2026-12-11",
    "days": 57,
-   "ret_pct": 11.04,
+   "ret_pct": 11.0,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 6.01,
-   "sharpe": 3.84,
+   "ret_30d_pct": 5.97,
+   "sharpe": 3.83,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1778,8 +1778,8 @@
     ],
     [
      "2026-12-11",
-     11.04,
-     -2.06
+     11.0,
+     -2.1
     ]
    ]
   },
@@ -2097,21 +2097,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 31,
+   "trades": 32,
    "start": "2026-10-26",
    "end": "2026-12-10",
    "days": 33,
-   "ret_pct": 0.88,
+   "ret_pct": 1.52,
    "max_dd_pct": -9.01,
-   "ret_30d_pct": -0.16,
-   "sharpe": 0.38,
+   "ret_30d_pct": 0.47,
+   "sharpe": 0.57,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 3.49,
    "worst_day_pct": -3.21,
-   "win_rate_pct": 48.4,
-   "profit_factor": 1.06,
+   "win_rate_pct": 50.0,
+   "profit_factor": 1.09,
    "curve": [
     [
      "2026-10-25",
@@ -2280,8 +2280,8 @@
     ],
     [
      "2026-12-10",
-     0.88,
-     -7.33
+     1.52,
+     -6.74
     ]
    ]
   },
@@ -2299,20 +2299,20 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 31,
+   "trades": 32,
    "start": "2026-10-26",
    "end": "2026-12-10",
    "days": 33,
-   "ret_pct": -2.23,
+   "ret_pct": -2.12,
    "max_dd_pct": -8.73,
-   "ret_30d_pct": -1.82,
-   "sharpe": -0.79,
+   "ret_30d_pct": -1.72,
+   "sharpe": -0.75,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 2.5,
    "worst_day_pct": -2.85,
-   "win_rate_pct": 58.1,
+   "win_rate_pct": 59.4,
    "profit_factor": 0.88,
    "curve": [
     [
@@ -2482,8 +2482,8 @@
     ],
     [
      "2026-12-10",
-     -2.23,
-     -4.61
+     -2.12,
+     -4.51
     ]
    ]
   },
@@ -2501,21 +2501,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 31,
+   "trades": 32,
    "start": "2026-10-26",
    "end": "2026-12-10",
    "days": 33,
-   "ret_pct": 4.26,
+   "ret_pct": -1.35,
    "max_dd_pct": -17.06,
-   "ret_30d_pct": -2.11,
-   "sharpe": 1.07,
+   "ret_30d_pct": -7.38,
+   "sharpe": -0.08,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 4.85,
    "worst_day_pct": -6.27,
-   "win_rate_pct": 64.5,
-   "profit_factor": 1.21,
+   "win_rate_pct": 62.5,
+   "profit_factor": 0.99,
    "curve": [
     [
      "2026-10-25",
@@ -2684,8 +2684,8 @@
     ],
     [
      "2026-12-10",
-     4.26,
-     -4.25
+     -1.35,
+     -9.4
     ]
    ]
   },
@@ -2703,21 +2703,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 31,
+   "trades": 32,
    "start": "2026-10-26",
    "end": "2026-12-10",
    "days": 33,
-   "ret_pct": 13.95,
+   "ret_pct": 10.83,
    "max_dd_pct": -12.59,
-   "ret_30d_pct": 5.38,
-   "sharpe": 2.63,
+   "ret_30d_pct": 2.5,
+   "sharpe": 2.08,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 6.13,
    "worst_day_pct": -5.76,
-   "win_rate_pct": 48.4,
-   "profit_factor": 1.62,
+   "win_rate_pct": 46.9,
+   "profit_factor": 1.44,
    "curve": [
     [
      "2026-10-25",
@@ -2886,8 +2886,8 @@
     ],
     [
      "2026-12-10",
-     13.95,
-     0.0
+     10.83,
+     -2.73
     ]
    ]
   },
@@ -3839,7 +3839,7 @@
    "start": "2026-11-19",
    "end": "2026-12-11",
    "days": 17,
-   "ret_pct": 0.16,
+   "ret_pct": 0.18,
    "max_dd_pct": -0.89,
    "ret_30d_pct": null,
    "sharpe": null,
@@ -3849,7 +3849,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.33,
    "win_rate_pct": 40.0,
-   "profit_factor": 1.15,
+   "profit_factor": 1.17,
    "curve": [
     [
      "2026-11-18",
@@ -3938,8 +3938,8 @@
     ],
     [
      "2026-12-11",
-     0.16,
-     -0.83
+     0.18,
+     -0.81
     ]
    ]
   },
@@ -3969,7 +3969,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.31,
    "win_rate_pct": 50.0,
-   "profit_factor": 1.16,
+   "profit_factor": 1.17,
    "curve": [
     [
      "2026-11-18",
@@ -4059,7 +4059,7 @@
     [
      "2026-12-11",
      0.12,
-     -0.32
+     -0.31
     ]
    ]
   }
@@ -4067,8 +4067,8 @@
  "books_shown": 14,
  "tally": {
   "shown": 14,
-  "up": 11,
-  "down": 3,
+  "up": 10,
+  "down": 4,
   "flat": 0,
   "no_figure": 0
  },
@@ -4077,8 +4077,8 @@
   "n": 10,
   "shown": 4,
   "with_figure": 10,
-  "lo_pct": -4.8,
-  "hi_pct": 13.9
+  "lo_pct": -5.0,
+  "hi_pct": 10.8
  },
  "earlier_tests": {
   "n": 8,
