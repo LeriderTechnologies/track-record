@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-12 04:47 UTC",
+ "as_of": "2026-12-12 05:47 UTC",
  "ledger_date": "2026-12-12",
  "books": [
   {
@@ -577,7 +577,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -22.28,
+    "ret_pct": -22.1,
     "max_dd_pct": -50.27,
     "end": "2026-12-12"
    },
@@ -589,18 +589,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -22.28%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -22.10%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 66,
    "start": "2026-06-25",
    "end": "2026-12-12",
    "days": 171,
-   "ret_pct": 134.78,
+   "ret_pct": 135.3,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 1.15,
-   "sharpe": 2.5,
-   "sortino": 5.1,
+   "ret_30d_pct": 1.38,
+   "sharpe": 2.51,
+   "sortino": 5.11,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1465,8 +1465,8 @@
     ],
     [
      "2026-12-12",
-     134.78,
-     -25.8
+     135.3,
+     -25.64
     ]
    ]
   },
