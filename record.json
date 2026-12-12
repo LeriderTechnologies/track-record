@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-12 01:47 UTC",
+ "as_of": "2026-12-12 02:47 UTC",
  "ledger_date": "2026-12-12",
  "books": [
   {
@@ -577,7 +577,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -22.75,
+    "ret_pct": -22.27,
     "max_dd_pct": -50.27,
     "end": "2026-12-12"
    },
@@ -589,18 +589,18 @@
    "ongoing": true,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -22.75%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -22.27%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 66,
    "start": "2026-06-25",
    "end": "2026-12-12",
    "days": 171,
-   "ret_pct": 135.86,
+   "ret_pct": 135.63,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 1.62,
+   "ret_30d_pct": 1.52,
    "sharpe": 2.51,
-   "sortino": 5.12,
+   "sortino": 5.11,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1465,8 +1465,8 @@
     ],
     [
      "2026-12-12",
-     135.86,
-     -25.46
+     135.63,
+     -25.53
     ]
    ]
   },
@@ -2943,21 +2943,21 @@
    "ongoing": true,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 40,
+   "trades": 41,
    "start": "2026-11-01",
    "end": "2026-12-11",
    "days": 41,
-   "ret_pct": -2.71,
-   "max_dd_pct": -5.06,
-   "ret_30d_pct": -4.37,
-   "sharpe": -2.12,
+   "ret_pct": -3.57,
+   "max_dd_pct": -5.89,
+   "ret_30d_pct": -5.21,
+   "sharpe": -2.75,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 1.08,
    "worst_day_pct": -2.02,
-   "win_rate_pct": 42.5,
-   "profit_factor": 0.75,
+   "win_rate_pct": 41.5,
+   "profit_factor": 0.69,
    "curve": [
     [
      "2026-10-31",
@@ -3166,8 +3166,8 @@
     ],
     [
      "2026-12-11",
-     -2.71,
-     -5.06
+     -3.57,
+     -5.89
     ]
    ]
   },
