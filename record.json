@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-14 01:48 UTC",
+ "as_of": "2026-12-14 02:48 UTC",
  "ledger_date": "2026-12-14",
  "books": [
   {
@@ -2989,21 +2989,21 @@
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 42,
+   "trades": 43,
    "start": "2026-11-01",
    "end": "2026-12-13",
    "days": 43,
-   "ret_pct": -3.36,
-   "max_dd_pct": -5.89,
-   "ret_30d_pct": -4.53,
-   "sharpe": -2.52,
+   "ret_pct": -3.77,
+   "max_dd_pct": -6.09,
+   "ret_30d_pct": -4.93,
+   "sharpe": -2.83,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 1.08,
    "worst_day_pct": -2.02,
-   "win_rate_pct": 42.9,
-   "profit_factor": 0.71,
+   "win_rate_pct": 41.9,
+   "profit_factor": 0.69,
    "curve": [
     [
      "2026-10-31",
@@ -3222,8 +3222,8 @@
     ],
     [
      "2026-12-13",
-     -3.36,
-     -5.69
+     -3.77,
+     -6.09
     ]
    ]
   },
