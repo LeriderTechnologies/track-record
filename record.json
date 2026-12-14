@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-14 14:47 UTC",
+ "as_of": "2026-12-14 15:47 UTC",
  "ledger_date": "2026-12-14",
  "books": [
   {
@@ -610,11 +610,11 @@
    "start": "2026-06-25",
    "end": "2026-12-13",
    "days": 172,
-   "ret_pct": 135.56,
+   "ret_pct": 133.82,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": 1.49,
-   "sharpe": 2.5,
-   "sortino": 5.1,
+   "ret_30d_pct": 0.74,
+   "sharpe": 2.48,
+   "sortino": 5.06,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1484,8 +1484,8 @@
     ],
     [
      "2026-12-13",
-     135.56,
-     -25.55
+     133.82,
+     -26.1
     ]
    ]
   },
@@ -1494,7 +1494,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -42.99,
+    "ret_pct": -43.26,
     "max_dd_pct": -48.77,
     "end": "2026-12-14"
    },
@@ -1507,17 +1507,17 @@
    "paused": false,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -42.99%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -43.26%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 13,
    "start": "2026-10-16",
    "end": "2026-12-14",
    "days": 60,
-   "ret_pct": 11.69,
+   "ret_pct": 11.46,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 4.7,
-   "sharpe": 3.93,
+   "ret_30d_pct": 4.48,
+   "sharpe": 3.86,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1828,8 +1828,8 @@
     ],
     [
      "2026-12-14",
-     11.69,
-     -1.5
+     11.46,
+     -1.7
     ]
    ]
   },
@@ -3935,8 +3935,8 @@
    "start": "2026-11-19",
    "end": "2026-12-14",
    "days": 18,
-   "ret_pct": -0.07,
-   "max_dd_pct": -1.06,
+   "ret_pct": -0.05,
+   "max_dd_pct": -1.04,
    "ret_30d_pct": null,
    "sharpe": null,
    "sortino": null,
@@ -3945,7 +3945,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.33,
    "win_rate_pct": 36.4,
-   "profit_factor": 0.94,
+   "profit_factor": 0.96,
    "curve": [
     [
      "2026-11-18",
@@ -4039,8 +4039,8 @@
     ],
     [
      "2026-12-14",
-     -0.07,
-     -1.06
+     -0.05,
+     -1.04
     ]
    ]
   },
@@ -4166,7 +4166,7 @@
     [
      "2026-12-14",
      0.14,
-     -0.3
+     -0.29
     ]
    ]
   }
