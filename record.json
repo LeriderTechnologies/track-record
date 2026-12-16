@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-16 00:47 UTC",
+ "as_of": "2026-12-16 01:47 UTC",
  "ledger_date": "2026-12-16",
  "books": [
   {
@@ -19,21 +19,21 @@
    "paused": false,
    "basis": "Account equity, open positions included.",
    "notes": [],
-   "trades": 35,
+   "trades": 36,
    "start": "2026-11-10",
-   "end": "2026-12-14",
-   "days": 35,
-   "ret_pct": 6.18,
+   "end": "2026-12-15",
+   "days": 36,
+   "ret_pct": 3.96,
    "max_dd_pct": -6.6,
-   "ret_30d_pct": 4.01,
-   "sharpe": 1.96,
+   "ret_30d_pct": 2.52,
+   "sharpe": 1.29,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 7.43,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 54.3,
-   "profit_factor": 1.37,
+   "win_rate_pct": 52.8,
+   "profit_factor": 1.22,
    "curve": [
     [
      "2026-11-09",
@@ -214,6 +214,11 @@
      "2026-12-14",
      6.18,
      -1.12
+    ],
+    [
+     "2026-12-15",
+     3.96,
+     -3.18
     ]
    ]
   },
@@ -1519,9 +1524,9 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -46.13,
+    "ret_pct": -45.93,
     "max_dd_pct": -48.77,
-    "end": "2026-12-15"
+    "end": "2026-12-16"
    },
    "codename": "Garnet",
    "market": "Bitcoin",
@@ -1532,7 +1537,7 @@
    "paused": false,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -46.13%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -45.93%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 14,
@@ -4036,10 +4041,10 @@
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 23,
+   "trades": 24,
    "start": "2026-11-19",
-   "end": "2026-12-15",
-   "days": 19,
+   "end": "2026-12-16",
+   "days": 20,
    "ret_pct": 0.04,
    "max_dd_pct": -1.04,
    "ret_30d_pct": null,
@@ -4049,7 +4054,7 @@
    "sample": null,
    "best_day_pct": 0.32,
    "worst_day_pct": -0.33,
-   "win_rate_pct": 39.1,
+   "win_rate_pct": 37.5,
    "profit_factor": 1.03,
    "curve": [
     [
@@ -4151,6 +4156,11 @@
      "2026-12-15",
      0.04,
      -0.94
+    ],
+    [
+     "2026-12-16",
+     0.04,
+     -0.94
     ]
    ]
   },
@@ -4167,10 +4177,10 @@
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 23,
+   "trades": 24,
    "start": "2026-11-19",
-   "end": "2026-12-15",
-   "days": 19,
+   "end": "2026-12-16",
+   "days": 20,
    "ret_pct": -0.03,
    "max_dd_pct": -0.47,
    "ret_30d_pct": null,
@@ -4180,7 +4190,7 @@
    "sample": null,
    "best_day_pct": 0.23,
    "worst_day_pct": -0.31,
-   "win_rate_pct": 47.8,
+   "win_rate_pct": 50.0,
    "profit_factor": 0.97,
    "curve": [
     [
@@ -4282,6 +4292,11 @@
      "2026-12-15",
      -0.03,
      -0.47
+    ],
+    [
+     "2026-12-16",
+     -0.03,
+     -0.46
     ]
    ]
   }
