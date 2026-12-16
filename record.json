@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-16 21:47 UTC",
+ "as_of": "2026-12-16 22:47 UTC",
  "ledger_date": "2026-12-16",
  "books": [
   {
@@ -1524,7 +1524,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -46.7,
+    "ret_pct": -46.53,
     "max_dd_pct": -48.77,
     "end": "2026-12-16"
    },
@@ -1537,7 +1537,7 @@
    "paused": false,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -46.70%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -46.53%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 14,
@@ -3781,21 +3781,21 @@
    "notes": [
     "Paper since 2026-11-03, after its live period to 2026-11-02 (its live row is under Live on own money)."
    ],
-   "trades": 12,
+   "trades": 13,
    "start": "2026-11-03",
-   "end": "2026-12-15",
-   "days": 31,
-   "ret_pct": 15.24,
+   "end": "2026-12-16",
+   "days": 32,
+   "ret_pct": 24.08,
    "max_dd_pct": -9.6,
-   "ret_30d_pct": 3.58,
-   "sharpe": 2.37,
+   "ret_30d_pct": 11.52,
+   "sharpe": 3.24,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 11.46,
    "worst_day_pct": -7.35,
-   "win_rate_pct": 58.3,
-   "profit_factor": 1.89,
+   "win_rate_pct": 61.5,
+   "profit_factor": 2.32,
    "curve": [
     [
      "2026-11-02",
@@ -3956,6 +3956,11 @@
      "2026-12-15",
      15.24,
      -2.36
+    ],
+    [
+     "2026-12-16",
+     24.08,
+     0.0
     ]
    ]
   },
