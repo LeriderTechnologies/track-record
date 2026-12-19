@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-19 10:47 UTC",
+ "as_of": "2026-12-19 11:47 UTC",
  "ledger_date": "2026-12-19",
  "books": [
   {
@@ -640,7 +640,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -22.93,
+    "ret_pct": -22.77,
     "max_dd_pct": -50.27,
     "end": "2026-12-19"
    },
@@ -653,18 +653,18 @@
    "paused": false,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -22.93%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -22.77%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 68,
    "start": "2026-06-25",
    "end": "2026-12-19",
    "days": 178,
-   "ret_pct": 131.46,
+   "ret_pct": 130.49,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -6.44,
-   "sharpe": 2.41,
-   "sortino": 4.89,
+   "ret_30d_pct": -6.83,
+   "sharpe": 2.4,
+   "sortino": 4.86,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
@@ -1564,8 +1564,8 @@
     ],
     [
      "2026-12-19",
-     131.46,
-     -26.85
+     130.49,
+     -27.16
     ]
    ]
   },
@@ -2289,21 +2289,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 37,
+   "trades": 38,
    "start": "2026-10-26",
    "end": "2026-12-18",
    "days": 39,
-   "ret_pct": 2.87,
+   "ret_pct": 2.47,
    "max_dd_pct": -9.01,
-   "ret_30d_pct": -3.24,
-   "sharpe": 0.87,
+   "ret_30d_pct": -3.61,
+   "sharpe": 0.76,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 3.49,
    "worst_day_pct": -3.21,
-   "win_rate_pct": 51.4,
-   "profit_factor": 1.15,
+   "win_rate_pct": 50.0,
+   "profit_factor": 1.13,
    "curve": [
     [
      "2026-10-25",
@@ -2502,8 +2502,8 @@
     ],
     [
      "2026-12-18",
-     2.87,
-     -5.5
+     2.47,
+     -5.87
     ]
    ]
   },
@@ -2522,21 +2522,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 37,
+   "trades": 38,
    "start": "2026-10-26",
    "end": "2026-12-18",
    "days": 39,
-   "ret_pct": -1.28,
+   "ret_pct": -0.87,
    "max_dd_pct": -8.73,
-   "ret_30d_pct": -3.61,
-   "sharpe": -0.36,
+   "ret_30d_pct": -3.21,
+   "sharpe": -0.22,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 2.5,
    "worst_day_pct": -2.85,
-   "win_rate_pct": 56.8,
-   "profit_factor": 0.94,
+   "win_rate_pct": 57.9,
+   "profit_factor": 0.97,
    "curve": [
     [
      "2026-10-25",
@@ -2735,8 +2735,8 @@
     ],
     [
      "2026-12-18",
-     -1.28,
-     -3.68
+     -0.87,
+     -3.29
     ]
    ]
   },
@@ -2755,21 +2755,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 37,
+   "trades": 38,
    "start": "2026-10-26",
    "end": "2026-12-18",
    "days": 39,
-   "ret_pct": 1.15,
+   "ret_pct": 3.78,
    "max_dd_pct": -17.06,
-   "ret_30d_pct": 1.4,
-   "sharpe": 0.38,
+   "ret_30d_pct": 4.04,
+   "sharpe": 0.81,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 4.85,
    "worst_day_pct": -6.27,
-   "win_rate_pct": 64.9,
-   "profit_factor": 1.07,
+   "win_rate_pct": 65.8,
+   "profit_factor": 1.15,
    "curve": [
     [
      "2026-10-25",
@@ -2968,8 +2968,8 @@
     ],
     [
      "2026-12-18",
-     1.15,
-     -7.1
+     3.78,
+     -4.69
     ]
    ]
   },
@@ -2988,21 +2988,21 @@
    "notes": [
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 37,
+   "trades": 38,
    "start": "2026-10-26",
    "end": "2026-12-18",
    "days": 39,
-   "ret_pct": 15.0,
+   "ret_pct": 18.2,
    "max_dd_pct": -12.59,
-   "ret_30d_pct": 11.15,
-   "sharpe": 2.44,
+   "ret_30d_pct": 14.24,
+   "sharpe": 2.86,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 6.13,
    "worst_day_pct": -5.76,
-   "win_rate_pct": 48.6,
-   "profit_factor": 1.54,
+   "win_rate_pct": 50.0,
+   "profit_factor": 1.63,
    "curve": [
     [
      "2026-10-25",
@@ -3201,7 +3201,7 @@
     ],
     [
      "2026-12-18",
-     15.0,
+     18.2,
      0.0
     ]
    ]
@@ -4499,8 +4499,8 @@
   "n": 10,
   "shown": 4,
   "with_figure": 10,
-  "lo_pct": -10.0,
-  "hi_pct": 15.0
+  "lo_pct": -11.3,
+  "hi_pct": 18.2
  },
  "earlier_tests": {
   "n": 8,
