@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-19 23:47 UTC",
+ "as_of": "2026-12-20 00:47 UTC",
  "ledger_date": "2026-12-20",
  "books": [
   {
@@ -640,7 +640,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -22.78,
+    "ret_pct": -22.92,
     "max_dd_pct": -50.27,
     "end": "2026-12-19"
    },
@@ -653,24 +653,24 @@
    "paused": false,
    "basis": "Whole-account equity, net of deposits and withdrawals, open positions included.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -22.78%, max drawdown -50.27%.",
+    "Bitcoin buy-and-hold over the same days: -22.92%, max drawdown -50.27%.",
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
    "trades": 68,
    "start": "2026-06-25",
-   "end": "2026-12-19",
-   "days": 178,
-   "ret_pct": 131.37,
+   "end": "2026-12-20",
+   "days": 179,
+   "ret_pct": 131.64,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -6.48,
+   "ret_30d_pct": -2.51,
    "sharpe": 2.41,
-   "sortino": 4.89,
+   "sortino": 4.88,
    "calmar": null,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
    "win_rate_pct": 51.5,
-   "profit_factor": 1.53,
+   "profit_factor": 1.52,
    "curve": [
     [
      "2026-06-24",
@@ -1564,8 +1564,13 @@
     ],
     [
      "2026-12-19",
-     131.37,
-     -26.88
+     132.14,
+     -26.64
+    ],
+    [
+     "2026-12-20",
+     131.64,
+     -26.79
     ]
    ]
   },
@@ -1574,7 +1579,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -42.65,
+    "ret_pct": -42.76,
     "max_dd_pct": -48.77,
     "end": "2026-12-19"
    },
@@ -1587,17 +1592,17 @@
    "paused": false,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -42.65%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -42.76%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 15,
    "start": "2026-10-16",
-   "end": "2026-12-19",
-   "days": 65,
-   "ret_pct": 11.88,
+   "end": "2026-12-20",
+   "days": 66,
+   "ret_pct": 11.79,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 4.88,
-   "sharpe": 3.68,
+   "ret_30d_pct": 3.12,
+   "sharpe": 3.63,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1935,6 +1940,11 @@
      "2026-12-19",
      11.88,
      -1.33
+    ],
+    [
+     "2026-12-20",
+     11.79,
+     -1.41
     ]
    ]
   },
@@ -1951,21 +1961,21 @@
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
    "notes": [],
-   "trades": 61,
+   "trades": 62,
    "start": "2026-10-20",
-   "end": "2026-12-19",
-   "days": 61,
-   "ret_pct": 3.0,
-   "max_dd_pct": -3.22,
-   "ret_30d_pct": 0.05,
-   "sharpe": 1.15,
+   "end": "2026-12-20",
+   "days": 62,
+   "ret_pct": 2.62,
+   "max_dd_pct": -3.29,
+   "ret_30d_pct": 0.26,
+   "sharpe": 1.01,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 3.78,
    "worst_day_pct": -1.68,
-   "win_rate_pct": 49.2,
-   "profit_factor": 1.18,
+   "win_rate_pct": 48.4,
+   "profit_factor": 1.16,
    "curve": [
     [
      "2026-10-19",
@@ -2276,6 +2286,11 @@
      "2026-12-19",
      3.0,
      -2.93
+    ],
+    [
+     "2026-12-20",
+     2.62,
+     -3.29
     ]
    ]
   },
@@ -4720,8 +4735,14 @@
   {
    "date": "2026-12-19",
    "side": "short",
-   "sized_ret_pct": null,
+   "sized_ret_pct": -2.74,
    "url": "https://x.com/ModelvsMarketAI/status/2134081283965821057"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "short",
+   "sized_ret_pct": null,
+   "url": "https://x.com/ModelvsMarketAI/status/2134443669499297823"
   }
  ],
  "posted_weekly": [
