@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-21 09:47 UTC",
+ "as_of": "2026-12-21 10:47 UTC",
  "ledger_date": "2026-12-21",
  "books": [
   {
@@ -1589,7 +1589,7 @@
    "part": "all",
    "benchmark": {
     "name": "Bitcoin",
-    "ret_pct": -44.92,
+    "ret_pct": -44.87,
     "max_dd_pct": -48.77,
     "end": "2026-12-21"
    },
@@ -1602,7 +1602,7 @@
    "paused": false,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
-    "Bitcoin buy-and-hold over the same days: -44.92%, max drawdown -48.77%.",
+    "Bitcoin buy-and-hold over the same days: -44.87%, max drawdown -48.77%.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 16,
@@ -4260,17 +4260,17 @@
    "start": "2026-11-19",
    "end": "2026-12-21",
    "days": 23,
-   "ret_pct": -0.76,
-   "max_dd_pct": -1.73,
-   "ret_30d_pct": -0.81,
+   "ret_pct": -0.71,
+   "max_dd_pct": -1.69,
+   "ret_30d_pct": -0.76,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
-   "win_rate_pct": 35.7,
-   "profit_factor": 0.64,
+   "win_rate_pct": 39.3,
+   "profit_factor": 0.66,
    "curve": [
     [
      "2026-11-18",
@@ -4389,8 +4389,8 @@
     ],
     [
      "2026-12-21",
-     -0.76,
-     -1.73
+     -0.71,
+     -1.69
     ]
    ]
   },
@@ -4411,17 +4411,17 @@
    "start": "2026-11-19",
    "end": "2026-12-21",
    "days": 23,
-   "ret_pct": -0.77,
+   "ret_pct": -0.73,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.53,
+   "ret_30d_pct": -0.49,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
-   "win_rate_pct": 42.9,
-   "profit_factor": 0.58,
+   "win_rate_pct": 46.4,
+   "profit_factor": 0.6,
    "curve": [
     [
      "2026-11-18",
@@ -4540,8 +4540,8 @@
     ],
     [
      "2026-12-21",
-     -0.77,
-     -1.2
+     -0.73,
+     -1.16
     ]
    ]
   }
