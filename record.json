@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-22 15:47 UTC",
+ "as_of": "2026-12-22 16:47 UTC",
  "ledger_date": "2026-12-22",
  "books": [
   {
@@ -674,12 +674,12 @@
    "start": "2026-06-25",
    "end": "2026-12-22",
    "days": 181,
-   "ret_pct": 131.57,
+   "ret_pct": 132.37,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -1.98,
-   "sharpe": 2.39,
-   "sortino": 4.85,
-   "calmar": 11.63,
+   "ret_30d_pct": -1.64,
+   "sharpe": 2.4,
+   "sortino": 4.87,
+   "calmar": 11.73,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1593,8 +1593,8 @@
     ],
     [
      "2026-12-22",
-     131.57,
-     -26.81
+     132.37,
+     -26.56
     ]
    ]
   },
@@ -1617,10 +1617,10 @@
    "start": "2026-10-16",
    "end": "2026-12-22",
    "days": 68,
-   "ret_pct": 11.84,
+   "ret_pct": 11.95,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 3.17,
-   "sharpe": 3.58,
+   "ret_30d_pct": 3.27,
+   "sharpe": 3.61,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1971,8 +1971,8 @@
     ],
     [
      "2026-12-22",
-     11.84,
-     -1.36
+     11.95,
+     -1.27
     ]
    ]
   },
@@ -4303,9 +4303,9 @@
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.68,
+   "ret_pct": -0.67,
    "max_dd_pct": -1.67,
-   "ret_30d_pct": -0.73,
+   "ret_30d_pct": -0.72,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4437,8 +4437,8 @@
     ],
     [
      "2026-12-22",
-     -0.68,
-     -1.66
+     -0.67,
+     -1.65
     ]
    ]
   },
@@ -4459,9 +4459,9 @@
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.48,
+   "ret_pct": -0.47,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.23,
+   "ret_30d_pct": -0.22,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4469,7 +4469,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 48.3,
-   "profit_factor": 0.74,
+   "profit_factor": 0.75,
    "curve": [
     [
      "2026-11-18",
@@ -4593,8 +4593,8 @@
     ],
     [
      "2026-12-22",
-     -0.48,
-     -0.91
+     -0.47,
+     -0.9
     ]
    ]
   }
