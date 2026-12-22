@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-22 19:47 UTC",
+ "as_of": "2026-12-22 20:47 UTC",
  "ledger_date": "2026-12-22",
  "books": [
   {
@@ -674,12 +674,12 @@
    "start": "2026-06-25",
    "end": "2026-12-22",
    "days": 181,
-   "ret_pct": 132.83,
+   "ret_pct": 126.27,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -1.44,
-   "sharpe": 2.4,
-   "sortino": 4.88,
-   "calmar": 11.79,
+   "ret_30d_pct": -4.22,
+   "sharpe": 2.33,
+   "sortino": 4.72,
+   "calmar": 10.98,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1593,8 +1593,8 @@
     ],
     [
      "2026-12-22",
-     132.83,
-     -26.42
+     126.27,
+     -28.49
     ]
    ]
   },
@@ -1618,10 +1618,10 @@
    "start": "2026-10-16",
    "end": "2026-12-22",
    "days": 68,
-   "ret_pct": 12.01,
+   "ret_pct": 11.12,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 3.32,
-   "sharpe": 3.63,
+   "ret_30d_pct": 2.51,
+   "sharpe": 3.35,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1972,8 +1972,8 @@
     ],
     [
      "2026-12-22",
-     12.01,
-     -1.22
+     11.12,
+     -1.99
     ]
    ]
   },
@@ -4307,9 +4307,9 @@
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.66,
+   "ret_pct": -0.67,
    "max_dd_pct": -1.67,
-   "ret_30d_pct": -0.71,
+   "ret_30d_pct": -0.72,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4317,7 +4317,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
    "win_rate_pct": 41.4,
-   "profit_factor": 0.69,
+   "profit_factor": 0.68,
    "curve": [
     [
      "2026-11-18",
@@ -4441,8 +4441,8 @@
     ],
     [
      "2026-12-22",
-     -0.66,
-     -1.64
+     -0.67,
+     -1.65
     ]
    ]
   },
@@ -4463,9 +4463,9 @@
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.54,
+   "ret_pct": -0.55,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.3,
+   "ret_30d_pct": -0.31,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4597,8 +4597,8 @@
     ],
     [
      "2026-12-22",
-     -0.54,
-     -0.97
+     -0.55,
+     -0.98
     ]
    ]
   }
