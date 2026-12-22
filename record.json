@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-22 16:47 UTC",
+ "as_of": "2026-12-22 17:47 UTC",
  "ledger_date": "2026-12-22",
  "books": [
   {
@@ -674,12 +674,12 @@
    "start": "2026-06-25",
    "end": "2026-12-22",
    "days": 181,
-   "ret_pct": 132.37,
+   "ret_pct": 133.73,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -1.64,
-   "sharpe": 2.4,
-   "sortino": 4.87,
-   "calmar": 11.73,
+   "ret_30d_pct": -1.06,
+   "sharpe": 2.41,
+   "sortino": 4.9,
+   "calmar": 11.9,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1593,8 +1593,8 @@
     ],
     [
      "2026-12-22",
-     132.37,
-     -26.56
+     133.73,
+     -26.13
     ]
    ]
   },
@@ -1611,16 +1611,17 @@
    "paused": false,
    "basis": "Net result per closed trade as % of the account balance before entry, compounded. The account trades live orders on simulated capital: no own money at risk.",
    "notes": [
+    "Since 2026-12-06 this book trades on a second account, also simulated capital; the row joins the two. The next lines are about the first account.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
    "trades": 16,
    "start": "2026-10-16",
    "end": "2026-12-22",
    "days": 68,
-   "ret_pct": 11.95,
+   "ret_pct": 12.13,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 3.27,
-   "sharpe": 3.61,
+   "ret_30d_pct": 3.43,
+   "sharpe": 3.67,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1971,8 +1972,8 @@
     ],
     [
      "2026-12-22",
-     11.95,
-     -1.27
+     12.13,
+     -1.11
     ]
    ]
   },
@@ -1988,7 +1989,9 @@
    "ongoing": true,
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
-   "notes": [],
+   "notes": [
+    "Corrected on 2026-12-22: pages from 2026-11-18 until that morning showed each day's result one day late. Each result now sits on the day it covers. At the correction the row went from 64 to 63 ledger days, its Sharpe from 1.05 to 1.06 and its win rate from 50.0% to 50.8%; the return (+2.79%) and the max drawdown (−3.29%) did not change."
+   ],
    "trades": 63,
    "start": "2026-10-20",
    "end": "2026-12-21",
@@ -4015,9 +4018,10 @@
    "money": "none",
    "ongoing": true,
    "paused": false,
-   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
+   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees. Slippage and financing are not included. No orders, no money.",
    "notes": [
-    "Paper since 2026-11-03, after its live period to 2026-11-02 (its live row is under Live on own money)."
+    "Paper since 2026-11-03, after its live period to 2026-11-02 (its live row is under Live on own money).",
+    "Corrected on 2026-12-18: the simulation had not applied the book's own stop, so pages from 2026-11-18 to 2026-12-18 showed this row too high (+33.51% on the last of them, +17.01% after the correction)."
    ],
    "trades": 15,
    "start": "2026-11-03",
@@ -4297,15 +4301,15 @@
    "money": "none",
    "ongoing": true,
    "paused": false,
-   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
+   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after the quoted spread and overnight financing. Slippage is not included. No orders, no money.",
    "notes": [],
    "trades": 29,
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.67,
+   "ret_pct": -0.63,
    "max_dd_pct": -1.67,
-   "ret_30d_pct": -0.72,
+   "ret_30d_pct": -0.68,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4313,7 +4317,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
    "win_rate_pct": 41.4,
-   "profit_factor": 0.68,
+   "profit_factor": 0.7,
    "curve": [
     [
      "2026-11-18",
@@ -4437,8 +4441,8 @@
     ],
     [
      "2026-12-22",
-     -0.67,
-     -1.65
+     -0.63,
+     -1.61
     ]
    ]
   },
@@ -4453,15 +4457,15 @@
    "money": "none",
    "ongoing": true,
    "paused": false,
-   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after modelled fees and slippage. No orders, no money.",
+   "basis": "Paper: the model's decisions in a simulated ledger, compounded, after the quoted spread and overnight financing. Slippage is not included. No orders, no money.",
    "notes": [],
    "trades": 29,
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.47,
+   "ret_pct": -0.53,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.22,
+   "ret_30d_pct": -0.28,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4469,7 +4473,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 48.3,
-   "profit_factor": 0.75,
+   "profit_factor": 0.71,
    "curve": [
     [
      "2026-11-18",
@@ -4593,8 +4597,8 @@
     ],
     [
      "2026-12-22",
-     -0.47,
-     -0.9
+     -0.53,
+     -0.96
     ]
    ]
   }
