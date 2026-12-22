@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-22 20:47 UTC",
+ "as_of": "2026-12-22 21:47 UTC",
  "ledger_date": "2026-12-22",
  "books": [
   {
@@ -670,21 +670,21 @@
    "notes": [
     "The daily calls posted on X (table below) are scored open to open from the model's prices, after fees, so they differ slightly from this account curve."
    ],
-   "trades": 68,
+   "trades": 69,
    "start": "2026-06-25",
    "end": "2026-12-22",
    "days": 181,
-   "ret_pct": 126.27,
+   "ret_pct": 120.81,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -4.22,
-   "sharpe": 2.33,
-   "sortino": 4.72,
-   "calmar": 10.98,
+   "ret_30d_pct": -6.53,
+   "sharpe": 2.27,
+   "sortino": 4.55,
+   "calmar": 10.33,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
-   "win_rate_pct": 51.5,
-   "profit_factor": 1.41,
+   "win_rate_pct": 50.7,
+   "profit_factor": 1.3,
    "curve": [
     [
      "2026-06-24",
@@ -1593,8 +1593,8 @@
     ],
     [
      "2026-12-22",
-     126.27,
-     -28.49
+     120.81,
+     -30.22
     ]
    ]
   },
@@ -1614,21 +1614,21 @@
     "Since 2026-12-06 this book trades on a second account, also simulated capital; the row joins the two. The next lines are about the first account.",
     "This account opened on 2026-09-21. Before this book began on 2026-10-16, it ran an earlier version of the same model and two other models (currencies, gold): 15 trades, −7.27% of the starting balance, not included here."
    ],
-   "trades": 16,
+   "trades": 17,
    "start": "2026-10-16",
    "end": "2026-12-22",
    "days": 68,
-   "ret_pct": 11.12,
+   "ret_pct": 10.39,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.51,
-   "sharpe": 3.35,
+   "ret_30d_pct": 1.83,
+   "sharpe": 3.09,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 4.5,
    "worst_day_pct": -2.15,
-   "win_rate_pct": 68.8,
-   "profit_factor": 3.19,
+   "win_rate_pct": 64.7,
+   "profit_factor": 2.45,
    "curve": [
     [
      "2026-10-15",
@@ -1972,8 +1972,8 @@
     ],
     [
      "2026-12-22",
-     11.12,
-     -1.99
+     10.39,
+     -2.64
     ]
    ]
   },
@@ -4307,9 +4307,9 @@
    "start": "2026-11-19",
    "end": "2026-12-22",
    "days": 24,
-   "ret_pct": -0.67,
+   "ret_pct": -0.68,
    "max_dd_pct": -1.67,
-   "ret_30d_pct": -0.72,
+   "ret_30d_pct": -0.73,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4441,7 +4441,7 @@
     ],
     [
      "2026-12-22",
-     -0.67,
+     -0.68,
      -1.65
     ]
    ]
