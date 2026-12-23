@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 13:49 UTC",
+ "as_of": "2026-12-23 14:50 UTC",
  "ledger_date": "2026-12-23",
  "books": [
   {
@@ -316,18 +316,18 @@
     "Paper since 2026-11-23, after its live period to 2026-11-20 (its live row is under Live on own money).",
     "Since 2026-11-28, ledger days count NYSE trading sessions only: the 2026-11-26 market holiday, a flat day on earlier pages, is no longer counted. Returns and drawdowns are unchanged."
    ],
-   "trades": 0,
+   "trades": 1,
    "start": "2026-11-23",
    "end": "2026-12-22",
    "days": 21,
-   "ret_pct": 0.0,
+   "ret_pct": 0.16,
    "max_dd_pct": 0.0,
-   "ret_30d_pct": 0.0,
+   "ret_30d_pct": 0.16,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
-   "best_day_pct": 0.0,
+   "best_day_pct": 0.16,
    "worst_day_pct": 0.0,
    "win_rate_pct": null,
    "profit_factor": null,
@@ -439,7 +439,7 @@
     ],
     [
      "2026-12-22",
-     0.0,
+     0.16,
      0.0
     ]
    ]
@@ -463,12 +463,12 @@
    "start": "2026-06-25",
    "end": "2026-12-23",
    "days": 182,
-   "ret_pct": 125.06,
+   "ret_pct": 126.22,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -4.71,
-   "sharpe": 2.31,
-   "sortino": 4.63,
-   "calmar": 10.71,
+   "ret_30d_pct": -4.21,
+   "sharpe": 2.32,
+   "sortino": 4.65,
+   "calmar": 10.85,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1387,8 +1387,8 @@
     ],
     [
      "2026-12-23",
-     125.06,
-     -28.87
+     126.22,
+     -28.5
     ]
    ]
   },
@@ -1412,10 +1412,10 @@
    "start": "2026-10-16",
    "end": "2026-12-23",
    "days": 69,
-   "ret_pct": 10.96,
+   "ret_pct": 11.12,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.5,
-   "sharpe": 3.22,
+   "ret_30d_pct": 2.65,
+   "sharpe": 3.26,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1771,8 +1771,8 @@
     ],
     [
      "2026-12-23",
-     10.96,
-     -2.14
+     11.12,
+     -2.0
     ]
    ]
   },
@@ -4302,9 +4302,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.68,
+   "ret_pct": -0.71,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.53,
+   "ret_30d_pct": -0.56,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4312,7 +4312,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 46.7,
-   "profit_factor": 0.65,
+   "profit_factor": 0.64,
    "curve": [
     [
      "2026-11-18",
@@ -4441,8 +4441,8 @@
     ],
     [
      "2026-12-23",
-     -0.68,
-     -1.11
+     -0.71,
+     -1.14
     ]
    ]
   }
