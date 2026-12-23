@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 00:47 UTC",
+ "as_of": "2026-12-23 01:47 UTC",
  "ledger_date": "2026-12-23",
  "books": [
   {
@@ -19,21 +19,21 @@
    "paused": false,
    "basis": "Account equity, open positions included.",
    "notes": [],
-   "trades": 42,
+   "trades": 43,
    "start": "2026-11-10",
-   "end": "2026-12-21",
-   "days": 42,
-   "ret_pct": 0.68,
+   "end": "2026-12-22",
+   "days": 43,
+   "ret_pct": 1.44,
    "max_dd_pct": -6.97,
-   "ret_30d_pct": 1.34,
-   "sharpe": 0.34,
+   "ret_30d_pct": 1.46,
+   "sharpe": 0.52,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 7.43,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 52.4,
-   "profit_factor": 1.05,
+   "win_rate_pct": 53.5,
+   "profit_factor": 1.08,
    "curve": [
     [
      "2026-11-09",
@@ -249,6 +249,11 @@
      "2026-12-21",
      0.68,
      -6.24
+    ],
+    [
+     "2026-12-22",
+     1.44,
+     -5.54
     ]
    ]
   },
@@ -679,12 +684,12 @@
    "start": "2026-06-25",
    "end": "2026-12-23",
    "days": 182,
-   "ret_pct": 121.81,
+   "ret_pct": 123.43,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -6.08,
-   "sharpe": 2.28,
-   "sortino": 4.56,
-   "calmar": 10.33,
+   "ret_30d_pct": -5.4,
+   "sharpe": 2.29,
+   "sortino": 4.59,
+   "calmar": 10.52,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1603,8 +1608,8 @@
     ],
     [
      "2026-12-23",
-     121.81,
-     -29.9
+     123.43,
+     -29.39
     ]
    ]
   },
@@ -1628,10 +1633,10 @@
    "start": "2026-10-16",
    "end": "2026-12-23",
    "days": 69,
-   "ret_pct": 10.49,
+   "ret_pct": 10.73,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.06,
-   "sharpe": 3.1,
+   "ret_30d_pct": 2.29,
+   "sharpe": 3.16,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1987,8 +1992,8 @@
     ],
     [
      "2026-12-23",
-     10.49,
-     -2.55
+     10.73,
+     -2.34
     ]
    ]
   },
@@ -4353,11 +4358,11 @@
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after the quoted spread and overnight financing. Slippage is not included. No orders, no money.",
    "notes": [],
-   "trades": 29,
+   "trades": 30,
    "start": "2026-11-19",
-   "end": "2026-12-22",
-   "days": 24,
-   "ret_pct": -0.68,
+   "end": "2026-12-23",
+   "days": 25,
+   "ret_pct": -0.69,
    "max_dd_pct": -1.67,
    "ret_30d_pct": -0.73,
    "sharpe": null,
@@ -4366,8 +4371,8 @@
    "sample": null,
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
-   "win_rate_pct": 41.4,
-   "profit_factor": 0.68,
+   "win_rate_pct": 40.0,
+   "profit_factor": 0.67,
    "curve": [
     [
      "2026-11-18",
@@ -4493,6 +4498,11 @@
      "2026-12-22",
      -0.68,
      -1.66
+    ],
+    [
+     "2026-12-23",
+     -0.69,
+     -1.67
     ]
    ]
   },
@@ -4509,21 +4519,21 @@
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after the quoted spread and overnight financing. Slippage is not included. No orders, no money.",
    "notes": [],
-   "trades": 29,
+   "trades": 30,
    "start": "2026-11-19",
-   "end": "2026-12-22",
-   "days": 24,
-   "ret_pct": -0.57,
+   "end": "2026-12-23",
+   "days": 25,
+   "ret_pct": -0.59,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.32,
+   "ret_30d_pct": -0.45,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
-   "win_rate_pct": 48.3,
-   "profit_factor": 0.69,
+   "win_rate_pct": 46.7,
+   "profit_factor": 0.68,
    "curve": [
     [
      "2026-11-18",
@@ -4649,6 +4659,11 @@
      "2026-12-22",
      -0.57,
      -1.0
+    ],
+    [
+     "2026-12-23",
+     -0.59,
+     -1.02
     ]
    ]
   }
