@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 03:47 UTC",
+ "as_of": "2026-12-23 04:47 UTC",
  "ledger_date": "2026-12-23",
  "books": [
   {
@@ -684,12 +684,12 @@
    "start": "2026-06-25",
    "end": "2026-12-23",
    "days": 182,
-   "ret_pct": 124.02,
+   "ret_pct": 122.78,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -5.15,
-   "sharpe": 2.3,
-   "sortino": 4.61,
-   "calmar": 10.59,
+   "ret_30d_pct": -5.67,
+   "sharpe": 2.29,
+   "sortino": 4.58,
+   "calmar": 10.44,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1608,8 +1608,8 @@
     ],
     [
      "2026-12-23",
-     124.02,
-     -29.2
+     122.78,
+     -29.59
     ]
    ]
   },
@@ -1633,10 +1633,10 @@
    "start": "2026-10-16",
    "end": "2026-12-23",
    "days": 69,
-   "ret_pct": 10.81,
+   "ret_pct": 10.63,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.36,
-   "sharpe": 3.18,
+   "ret_30d_pct": 2.19,
+   "sharpe": 3.14,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1992,8 +1992,8 @@
     ],
     [
      "2026-12-23",
-     10.81,
-     -2.27
+     10.63,
+     -2.43
     ]
    ]
   },
@@ -4364,7 +4364,7 @@
    "days": 25,
    "ret_pct": -0.69,
    "max_dd_pct": -1.67,
-   "ret_30d_pct": -0.72,
+   "ret_30d_pct": -0.73,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4523,9 +4523,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.63,
+   "ret_pct": -0.65,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.48,
+   "ret_30d_pct": -0.5,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4533,7 +4533,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 46.7,
-   "profit_factor": 0.67,
+   "profit_factor": 0.66,
    "curve": [
     [
      "2026-11-18",
@@ -4662,8 +4662,8 @@
     ],
     [
      "2026-12-23",
-     -0.63,
-     -1.06
+     -0.65,
+     -1.07
     ]
    ]
   }
