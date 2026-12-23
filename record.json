@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 21:47 UTC",
+ "as_of": "2026-12-23 22:47 UTC",
  "ledger_date": "2026-12-23",
  "books": [
   {
@@ -684,12 +684,12 @@
    "start": "2026-06-25",
    "end": "2026-12-23",
    "days": 182,
-   "ret_pct": 124.92,
+   "ret_pct": 124.16,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -4.76,
-   "sharpe": 2.31,
-   "sortino": 4.62,
-   "calmar": 10.7,
+   "ret_30d_pct": -5.09,
+   "sharpe": 2.3,
+   "sortino": 4.61,
+   "calmar": 10.61,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1608,8 +1608,8 @@
     ],
     [
      "2026-12-23",
-     124.92,
-     -28.92
+     124.16,
+     -29.16
     ]
    ]
   },
@@ -1633,10 +1633,10 @@
    "start": "2026-10-16",
    "end": "2026-12-23",
    "days": 69,
-   "ret_pct": 10.92,
+   "ret_pct": 10.79,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.46,
-   "sharpe": 3.21,
+   "ret_30d_pct": 2.34,
+   "sharpe": 3.18,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1992,8 +1992,8 @@
     ],
     [
      "2026-12-23",
-     10.92,
-     -2.17
+     10.79,
+     -2.29
     ]
    ]
   },
