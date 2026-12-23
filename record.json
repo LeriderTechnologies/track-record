@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 17:47 UTC",
+ "as_of": "2026-12-23 18:47 UTC",
  "ledger_date": "2026-12-23",
  "books": [
   {
@@ -463,12 +463,12 @@
    "start": "2026-06-25",
    "end": "2026-12-23",
    "days": 182,
-   "ret_pct": 124.55,
+   "ret_pct": 124.61,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -4.92,
-   "sharpe": 2.3,
+   "ret_30d_pct": -4.9,
+   "sharpe": 2.31,
    "sortino": 4.62,
-   "calmar": 10.65,
+   "calmar": 10.66,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1387,8 +1387,8 @@
     ],
     [
      "2026-12-23",
-     124.55,
-     -29.04
+     124.61,
+     -29.02
     ]
    ]
   },
@@ -1412,9 +1412,9 @@
    "start": "2026-10-16",
    "end": "2026-12-23",
    "days": 69,
-   "ret_pct": 10.87,
+   "ret_pct": 10.88,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.42,
+   "ret_30d_pct": 2.43,
    "sharpe": 3.2,
    "sortino": null,
    "calmar": null,
@@ -1771,8 +1771,8 @@
     ],
     [
      "2026-12-23",
-     10.87,
-     -2.22
+     10.88,
+     -2.21
     ]
    ]
   },
@@ -4141,9 +4141,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.71,
-   "max_dd_pct": -1.69,
-   "ret_30d_pct": -0.74,
+   "ret_pct": -0.75,
+   "max_dd_pct": -1.73,
+   "ret_30d_pct": -0.79,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4151,7 +4151,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
    "win_rate_pct": 40.0,
-   "profit_factor": 0.67,
+   "profit_factor": 0.65,
    "curve": [
     [
      "2026-11-18",
@@ -4280,8 +4280,8 @@
     ],
     [
      "2026-12-23",
-     -0.71,
-     -1.69
+     -0.75,
+     -1.73
     ]
    ]
   },
@@ -4302,9 +4302,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.72,
+   "ret_pct": -0.76,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.57,
+   "ret_30d_pct": -0.62,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4312,7 +4312,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 46.7,
-   "profit_factor": 0.64,
+   "profit_factor": 0.62,
    "curve": [
     [
      "2026-11-18",
@@ -4441,8 +4441,8 @@
     ],
     [
      "2026-12-23",
-     -0.72,
-     -1.15
+     -0.76,
+     -1.19
     ]
    ]
   }
