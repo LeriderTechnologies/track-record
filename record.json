@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 16:51 UTC",
+ "as_of": "2026-12-23 17:47 UTC",
  "ledger_date": "2026-12-23",
  "books": [
   {
@@ -463,12 +463,12 @@
    "start": "2026-06-25",
    "end": "2026-12-23",
    "days": 182,
-   "ret_pct": 124.95,
+   "ret_pct": 124.55,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -4.75,
-   "sharpe": 2.31,
-   "sortino": 4.63,
-   "calmar": 10.7,
+   "ret_30d_pct": -4.92,
+   "sharpe": 2.3,
+   "sortino": 4.62,
+   "calmar": 10.65,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1387,8 +1387,8 @@
     ],
     [
      "2026-12-23",
-     124.95,
-     -28.91
+     124.55,
+     -29.04
     ]
    ]
   },
@@ -1412,10 +1412,10 @@
    "start": "2026-10-16",
    "end": "2026-12-23",
    "days": 69,
-   "ret_pct": 10.93,
+   "ret_pct": 10.87,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.47,
-   "sharpe": 3.21,
+   "ret_30d_pct": 2.42,
+   "sharpe": 3.2,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -1771,8 +1771,8 @@
     ],
     [
      "2026-12-23",
-     10.93,
-     -2.16
+     10.87,
+     -2.22
     ]
    ]
   },
@@ -4141,9 +4141,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.7,
-   "max_dd_pct": -1.67,
-   "ret_30d_pct": -0.73,
+   "ret_pct": -0.71,
+   "max_dd_pct": -1.69,
+   "ret_30d_pct": -0.74,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4280,8 +4280,8 @@
     ],
     [
      "2026-12-23",
-     -0.7,
-     -1.67
+     -0.71,
+     -1.69
     ]
    ]
   },
@@ -4302,9 +4302,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.74,
+   "ret_pct": -0.72,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.59,
+   "ret_30d_pct": -0.57,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4312,7 +4312,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 46.7,
-   "profit_factor": 0.63,
+   "profit_factor": 0.64,
    "curve": [
     [
      "2026-11-18",
@@ -4441,8 +4441,8 @@
     ],
     [
      "2026-12-23",
-     -0.74,
-     -1.17
+     -0.72,
+     -1.15
     ]
    ]
   }
