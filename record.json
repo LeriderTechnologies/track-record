@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-24 02:47 UTC",
+ "as_of": "2026-12-24 03:47 UTC",
  "ledger_date": "2026-12-24",
  "books": [
   {
@@ -694,12 +694,12 @@
    "start": "2026-06-25",
    "end": "2026-12-24",
    "days": 183,
-   "ret_pct": 123.67,
+   "ret_pct": 124.08,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -3.96,
+   "ret_30d_pct": -3.79,
    "sharpe": 2.29,
    "sortino": 4.59,
-   "calmar": 10.43,
+   "calmar": 10.48,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1623,8 +1623,8 @@
     ],
     [
      "2026-12-24",
-     123.67,
-     -29.31
+     124.08,
+     -29.18
     ]
    ]
   },
@@ -1648,10 +1648,10 @@
    "start": "2026-10-16",
    "end": "2026-12-24",
    "days": 70,
-   "ret_pct": 10.72,
+   "ret_pct": 10.78,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.28,
-   "sharpe": 3.14,
+   "ret_30d_pct": 2.33,
+   "sharpe": 3.15,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2012,8 +2012,8 @@
     ],
     [
      "2026-12-24",
-     10.72,
-     -2.35
+     10.78,
+     -2.3
     ]
    ]
   },
@@ -4417,16 +4417,16 @@
    "start": "2026-11-19",
    "end": "2026-12-24",
    "days": 26,
-   "ret_pct": -0.76,
-   "max_dd_pct": -1.74,
-   "ret_30d_pct": -0.86,
+   "ret_pct": -0.75,
+   "max_dd_pct": -1.73,
+   "ret_30d_pct": -0.85,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
    "sample": null,
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
-   "win_rate_pct": 38.7,
+   "win_rate_pct": 41.9,
    "profit_factor": 0.65,
    "curve": [
     [
@@ -4561,8 +4561,8 @@
     ],
     [
      "2026-12-24",
-     -0.76,
-     -1.74
+     -0.75,
+     -1.73
     ]
    ]
   },
@@ -4583,7 +4583,7 @@
    "start": "2026-11-19",
    "end": "2026-12-24",
    "days": 26,
-   "ret_pct": -0.69,
+   "ret_pct": -0.7,
    "max_dd_pct": -1.23,
    "ret_30d_pct": -0.55,
    "sharpe": null,
@@ -4727,7 +4727,7 @@
     ],
     [
      "2026-12-24",
-     -0.69,
+     -0.7,
      -1.12
     ]
    ]
