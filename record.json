@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-23 23:47 UTC",
+ "as_of": "2026-12-24 00:47 UTC",
  "ledger_date": "2026-12-24",
  "books": [
   {
@@ -687,14 +687,14 @@
    ],
    "trades": 69,
    "start": "2026-06-25",
-   "end": "2026-12-23",
-   "days": 182,
-   "ret_pct": 124.46,
+   "end": "2026-12-24",
+   "days": 183,
+   "ret_pct": 124.45,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -4.96,
+   "ret_30d_pct": -3.62,
    "sharpe": 2.3,
-   "sortino": 4.61,
-   "calmar": 10.64,
+   "sortino": 4.6,
+   "calmar": 10.52,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1613,7 +1613,12 @@
     ],
     [
      "2026-12-23",
-     124.46,
+     124.05,
+     -29.19
+    ],
+    [
+     "2026-12-24",
+     124.45,
      -29.06
     ]
    ]
@@ -1638,9 +1643,9 @@
    "start": "2026-10-16",
    "end": "2026-12-24",
    "days": 70,
-   "ret_pct": 10.84,
+   "ret_pct": 10.83,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.39,
+   "ret_30d_pct": 2.38,
    "sharpe": 3.17,
    "sortino": null,
    "calmar": null,
@@ -2002,7 +2007,7 @@
     ],
     [
      "2026-12-24",
-     10.84,
+     10.83,
      -2.25
     ]
    ]
@@ -2022,21 +2027,21 @@
    "notes": [
     "Corrected on 2026-12-22: pages from 2026-11-18 until that morning showed each day's result one day late. Each result now sits on the day it covers. At the correction the row went from 64 to 63 ledger days, its Sharpe from 1.05 to 1.06 and its win rate from 50.0% to 50.8%; the return (+2.79%) and the max drawdown (−3.29%) did not change."
    ],
-   "trades": 64,
+   "trades": 65,
    "start": "2026-10-20",
-   "end": "2026-12-22",
-   "days": 64,
-   "ret_pct": 3.35,
+   "end": "2026-12-23",
+   "days": 65,
+   "ret_pct": 3.03,
    "max_dd_pct": -3.29,
-   "ret_30d_pct": 0.63,
-   "sharpe": 1.24,
+   "ret_30d_pct": 0.32,
+   "sharpe": 1.12,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 3.78,
    "worst_day_pct": -1.68,
-   "win_rate_pct": 51.6,
-   "profit_factor": 1.2,
+   "win_rate_pct": 50.8,
+   "profit_factor": 1.18,
    "curve": [
     [
      "2026-10-19",
@@ -2362,6 +2367,11 @@
      "2026-12-22",
      3.35,
      -2.6
+    ],
+    [
+     "2026-12-23",
+     3.03,
+     -2.9
     ]
    ]
   },
@@ -4402,9 +4412,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.76,
-   "max_dd_pct": -1.74,
-   "ret_30d_pct": -0.8,
+   "ret_pct": -0.75,
+   "max_dd_pct": -1.73,
+   "ret_30d_pct": -0.79,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4541,8 +4551,8 @@
     ],
     [
      "2026-12-23",
-     -0.76,
-     -1.74
+     -0.75,
+     -1.73
     ]
    ]
   },
@@ -4563,9 +4573,9 @@
    "start": "2026-11-19",
    "end": "2026-12-23",
    "days": 25,
-   "ret_pct": -0.7,
+   "ret_pct": -0.69,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.55,
+   "ret_30d_pct": -0.54,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4573,7 +4583,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 46.7,
-   "profit_factor": 0.64,
+   "profit_factor": 0.65,
    "curve": [
     [
      "2026-11-18",
@@ -4702,8 +4712,8 @@
     ],
     [
      "2026-12-23",
-     -0.7,
-     -1.13
+     -0.69,
+     -1.12
     ]
    ]
   }
@@ -4956,8 +4966,14 @@
   {
    "date": "2026-12-23",
    "side": "short",
-   "sized_ret_pct": null,
+   "sized_ret_pct": 1.85,
    "url": "https://x.com/ModelvsMarketAI/status/2135530833351954811"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "short",
+   "sized_ret_pct": null,
+   "url": "https://x.com/ModelvsMarketAI/status/2135893221523828823"
   }
  ],
  "posted_weekly": [
