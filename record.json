@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-24 07:47 UTC",
+ "as_of": "2026-12-24 08:47 UTC",
  "ledger_date": "2026-12-24",
  "books": [
   {
@@ -694,12 +694,12 @@
    "start": "2026-06-25",
    "end": "2026-12-24",
    "days": 183,
-   "ret_pct": 120.91,
+   "ret_pct": 119.87,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -5.15,
-   "sharpe": 2.26,
-   "sortino": 4.52,
-   "calmar": 10.11,
+   "ret_30d_pct": -5.59,
+   "sharpe": 2.25,
+   "sortino": 4.5,
+   "calmar": 9.99,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1623,8 +1623,8 @@
     ],
     [
      "2026-12-24",
-     120.91,
-     -30.18
+     119.87,
+     -30.51
     ]
    ]
   },
@@ -1648,10 +1648,10 @@
    "start": "2026-10-16",
    "end": "2026-12-24",
    "days": 70,
-   "ret_pct": 10.34,
+   "ret_pct": 10.19,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 1.92,
-   "sharpe": 3.03,
+   "ret_30d_pct": 1.79,
+   "sharpe": 2.99,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2012,8 +2012,8 @@
     ],
     [
      "2026-12-24",
-     10.34,
-     -2.69
+     10.19,
+     -2.81
     ]
    ]
   },
@@ -4409,7 +4409,7 @@
    "name": "Agate (Currencies)",
    "label": "paper",
    "money": "none",
-   "ongoing": true,
+   "ongoing": false,
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after the quoted spread and overnight financing. Slippage is not included. No orders, no money.",
    "notes": [],
@@ -4417,9 +4417,9 @@
    "start": "2026-11-19",
    "end": "2026-12-24",
    "days": 26,
-   "ret_pct": -0.79,
+   "ret_pct": -0.78,
    "max_dd_pct": -1.76,
-   "ret_30d_pct": -0.89,
+   "ret_30d_pct": null,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4427,7 +4427,7 @@
    "best_day_pct": 0.32,
    "worst_day_pct": -0.54,
    "win_rate_pct": 38.7,
-   "profit_factor": 0.64,
+   "profit_factor": 0.65,
    "curve": [
     [
      "2026-11-18",
@@ -4561,7 +4561,7 @@
     ],
     [
      "2026-12-24",
-     -0.79,
+     -0.78,
      -1.76
     ]
    ]
@@ -4575,7 +4575,7 @@
    "name": "Pearl (Currencies)",
    "label": "paper",
    "money": "none",
-   "ongoing": true,
+   "ongoing": false,
    "paused": false,
    "basis": "Paper: the model's decisions in a simulated ledger, compounded, after the quoted spread and overnight financing. Slippage is not included. No orders, no money.",
    "notes": [],
@@ -4583,9 +4583,9 @@
    "start": "2026-11-19",
    "end": "2026-12-24",
    "days": 26,
-   "ret_pct": -0.77,
+   "ret_pct": -0.76,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.62,
+   "ret_30d_pct": null,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4593,7 +4593,7 @@
    "best_day_pct": 0.23,
    "worst_day_pct": -0.52,
    "win_rate_pct": 45.2,
-   "profit_factor": 0.62,
+   "profit_factor": 0.63,
    "curve": [
     [
      "2026-11-18",
@@ -4727,8 +4727,8 @@
     ],
     [
      "2026-12-24",
-     -0.77,
-     -1.2
+     -0.76,
+     -1.19
     ]
    ]
   }
