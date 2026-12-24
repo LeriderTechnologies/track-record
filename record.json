@@ -3,7 +3,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-24 04:47 UTC",
+ "as_of": "2026-12-24 05:47 UTC",
  "ledger_date": "2026-12-24",
  "books": [
   {
@@ -694,12 +694,12 @@
    "start": "2026-06-25",
    "end": "2026-12-24",
    "days": 183,
-   "ret_pct": 123.87,
+   "ret_pct": 122.1,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -3.87,
-   "sharpe": 2.29,
-   "sortino": 4.59,
-   "calmar": 10.46,
+   "ret_30d_pct": -4.64,
+   "sharpe": 2.27,
+   "sortino": 4.55,
+   "calmar": 10.25,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1623,8 +1623,8 @@
     ],
     [
      "2026-12-24",
-     123.87,
-     -29.25
+     122.1,
+     -29.81
     ]
    ]
   },
@@ -1648,10 +1648,10 @@
    "start": "2026-10-16",
    "end": "2026-12-24",
    "days": 70,
-   "ret_pct": 10.75,
+   "ret_pct": 10.51,
    "max_dd_pct": -3.77,
-   "ret_30d_pct": 2.3,
-   "sharpe": 3.14,
+   "ret_30d_pct": 2.08,
+   "sharpe": 3.08,
    "sortino": null,
    "calmar": null,
    "sample": "short",
@@ -2012,8 +2012,8 @@
     ],
     [
      "2026-12-24",
-     10.75,
-     -2.33
+     10.51,
+     -2.54
     ]
    ]
   },
@@ -4417,9 +4417,9 @@
    "start": "2026-11-19",
    "end": "2026-12-24",
    "days": 26,
-   "ret_pct": -0.76,
-   "max_dd_pct": -1.74,
-   "ret_30d_pct": -0.86,
+   "ret_pct": -0.77,
+   "max_dd_pct": -1.75,
+   "ret_30d_pct": -0.87,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4561,8 +4561,8 @@
     ],
     [
      "2026-12-24",
-     -0.76,
-     -1.74
+     -0.77,
+     -1.75
     ]
    ]
   },
@@ -4583,9 +4583,9 @@
    "start": "2026-11-19",
    "end": "2026-12-24",
    "days": 26,
-   "ret_pct": -0.73,
+   "ret_pct": -0.75,
    "max_dd_pct": -1.23,
-   "ret_30d_pct": -0.58,
+   "ret_30d_pct": -0.6,
    "sharpe": null,
    "sortino": null,
    "calmar": null,
@@ -4727,8 +4727,8 @@
     ],
     [
      "2026-12-24",
-     -0.73,
-     -1.16
+     -0.75,
+     -1.18
     ]
    ]
   }
