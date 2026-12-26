@@ -32,8 +32,8 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-26 22:47 UTC",
- "ledger_date": "2026-12-26",
+ "as_of": "2026-12-26 23:47 UTC",
+ "ledger_date": "2026-12-27",
  "books": [
   {
    "id": "cobalt",
@@ -587,12 +587,12 @@
    "start": "2026-06-25",
    "end": "2026-12-26",
    "days": 185,
-   "ret_pct": 111.2,
+   "ret_pct": 110.73,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -9.47,
-   "sharpe": 2.14,
-   "sortino": 4.22,
-   "calmar": 8.84,
+   "ret_30d_pct": -9.67,
+   "sharpe": 2.13,
+   "sortino": 4.21,
+   "calmar": 8.78,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1526,8 +1526,8 @@
     ],
     [
      "2026-12-26",
-     111.2,
-     -33.25
+     110.73,
+     -33.4
     ]
    ]
   },
@@ -2575,7 +2575,7 @@
   }
  ],
  "nightly_seal": {
-  "day": "2026-12-25",
-  "root_sha256": "6e151c7f6ee5ff1367af96b84e90b42d34efad8f9810e006efb1a0eafeec4c91"
+  "day": "2026-12-26",
+  "root_sha256": "5cd059f2f020e0f97046d7127bc6e5621c1142a9264f0962d020bb450df576cb"
  }
 }
