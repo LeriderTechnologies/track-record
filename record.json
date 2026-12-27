@@ -32,7 +32,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-26 23:47 UTC",
+ "as_of": "2026-12-27 00:47 UTC",
  "ledger_date": "2026-12-27",
  "books": [
   {
@@ -50,21 +50,21 @@
    "notes": [
     "Corrected on 2026-12-23: pages from that afternoon and evening showed this row empty; its 43 days to 2026-12-22 (+1.44%) are back unchanged. The strategy of this account changed on 2026-12-24; the row covers every day, before and after."
    ],
-   "trades": 46,
+   "trades": 47,
    "start": "2026-11-10",
-   "end": "2026-12-25",
-   "days": 46,
-   "ret_pct": 2.94,
+   "end": "2026-12-26",
+   "days": 47,
+   "ret_pct": 3.41,
    "max_dd_pct": -6.97,
-   "ret_30d_pct": 3.27,
-   "sharpe": 0.87,
+   "ret_30d_pct": 3.22,
+   "sharpe": 0.97,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 7.43,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 54.3,
-   "profit_factor": 1.14,
+   "win_rate_pct": 55.3,
+   "profit_factor": 1.16,
    "curve": [
     [
      "2026-11-09",
@@ -300,6 +300,11 @@
      "2026-12-25",
      2.94,
      -4.13
+    ],
+    [
+     "2026-12-26",
+     3.41,
+     -3.7
     ]
    ]
   },
@@ -585,14 +590,14 @@
    ],
    "trades": 70,
    "start": "2026-06-25",
-   "end": "2026-12-26",
-   "days": 185,
-   "ret_pct": 110.73,
+   "end": "2026-12-27",
+   "days": 186,
+   "ret_pct": 110.35,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -9.67,
-   "sharpe": 2.13,
-   "sortino": 4.21,
-   "calmar": 8.78,
+   "ret_30d_pct": -9.2,
+   "sharpe": 2.12,
+   "sortino": 4.19,
+   "calmar": 8.65,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
@@ -1526,8 +1531,13 @@
     ],
     [
      "2026-12-26",
-     110.73,
-     -33.4
+     110.61,
+     -33.44
+    ],
+    [
+     "2026-12-27",
+     110.35,
+     -33.52
     ]
    ]
   },
@@ -2546,6 +2556,11 @@
    "date": "2026-12-26",
    "side": "short",
    "url": "https://x.com/ModelvsMarketAI/status/2136617999469531492"
+  },
+  {
+   "date": "2026-12-27",
+   "side": "short",
+   "url": "https://x.com/ModelvsMarketAI/status/2136980388387983396"
   }
  ],
  "posted_weekly": [
