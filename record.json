@@ -32,7 +32,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-27 23:47 UTC",
+ "as_of": "2026-12-28 00:47 UTC",
  "ledger_date": "2026-12-28",
  "books": [
   {
@@ -50,21 +50,21 @@
    "notes": [
     "Corrected on 2026-12-23: pages from that afternoon and evening showed this row empty; its 43 days to 2026-12-22 (+1.44%) are back unchanged. The strategy of this account changed on 2026-12-24; the row covers every day, before and after."
    ],
-   "trades": 47,
+   "trades": 48,
    "start": "2026-11-10",
-   "end": "2026-12-26",
-   "days": 47,
-   "ret_pct": 3.41,
+   "end": "2026-12-27",
+   "days": 48,
+   "ret_pct": 5.71,
    "max_dd_pct": -6.97,
-   "ret_30d_pct": 3.22,
-   "sharpe": 0.97,
+   "ret_30d_pct": 7.87,
+   "sharpe": 1.46,
    "sortino": null,
    "calmar": null,
    "sample": "short",
    "best_day_pct": 7.43,
    "worst_day_pct": -3.59,
-   "win_rate_pct": 55.3,
-   "profit_factor": 1.16,
+   "win_rate_pct": 56.2,
+   "profit_factor": 1.25,
    "curve": [
     [
      "2026-11-09",
@@ -305,6 +305,11 @@
      "2026-12-26",
      3.41,
      -3.7
+    ],
+    [
+     "2026-12-27",
+     5.71,
+     -1.56
     ]
    ]
   },
@@ -588,20 +593,20 @@
     "The daily calls posted on X (table below) are the model's; the table gives no results.",
     "The model behind this account was replaced on 2026-10-12; the row covers the whole account, both models."
    ],
-   "trades": 70,
+   "trades": 71,
    "start": "2026-06-25",
-   "end": "2026-12-27",
-   "days": 186,
-   "ret_pct": 111.43,
+   "end": "2026-12-28",
+   "days": 187,
+   "ret_pct": 111.33,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -8.73,
-   "sharpe": 2.13,
-   "sortino": 4.22,
-   "calmar": 8.77,
+   "ret_30d_pct": -8.21,
+   "sharpe": 2.12,
+   "sortino": 4.2,
+   "calmar": 8.67,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
-   "win_rate_pct": 50.0,
+   "win_rate_pct": 50.7,
    "profit_factor": 1.22,
    "curve": [
     [
@@ -1536,8 +1541,13 @@
     ],
     [
      "2026-12-27",
-     111.43,
+     111.42,
      -33.18
+    ],
+    [
+     "2026-12-28",
+     111.33,
+     -33.21
     ]
    ]
   },
@@ -2561,6 +2571,11 @@
    "date": "2026-12-27",
    "side": "short",
    "url": "https://x.com/ModelvsMarketAI/status/2136980388387983396"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "cash",
+   "url": "https://x.com/ModelvsMarketAI/status/2137342775754367310"
   }
  ],
  "posted_weekly": [
