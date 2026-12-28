@@ -32,7 +32,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2026-12-28 07:47 UTC",
+ "as_of": "2026-12-28 08:47 UTC",
  "ledger_date": "2026-12-28",
  "books": [
   {
@@ -2602,6 +2602,10 @@
   {
    "date": "2026-12-21",
    "url": "https://x.com/ModelvsMarketAI/status/2134921822533570667"
+  },
+  {
+   "date": "2026-12-28",
+   "url": "https://x.com/ModelvsMarketAI/status/2137458538058256871"
   }
  ],
  "nightly_seal": {
