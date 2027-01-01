@@ -32,7 +32,7 @@
  "title": "Model vs the Market: track record",
  "publisher": "Lerider Technologies (research)",
  "scope": "selected books, live and paper",
- "as_of": "2027-01-01 10:47 UTC",
+ "as_of": "2027-01-01 11:47 UTC",
  "ledger_date": "2027-01-01",
  "books": [
   {
@@ -613,21 +613,21 @@
     "The daily calls posted on X (table below) are the model's; the table gives no results.",
     "The model behind this account was replaced on 2026-10-12; the row covers the whole account, both models."
    ],
-   "trades": 72,
+   "trades": 73,
    "start": "2026-06-25",
    "end": "2027-01-01",
    "days": 191,
-   "ret_pct": 107.17,
+   "ret_pct": 106.25,
    "max_dd_pct": -38.16,
-   "ret_30d_pct": -10.55,
-   "sharpe": 2.05,
-   "sortino": 4.03,
-   "calmar": 7.92,
+   "ret_30d_pct": -10.95,
+   "sharpe": 2.04,
+   "sortino": 4.01,
+   "calmar": 7.83,
    "sample": "ok",
    "best_day_pct": 23.87,
    "worst_day_pct": -13.22,
-   "win_rate_pct": 50.0,
-   "profit_factor": 1.2,
+   "win_rate_pct": 49.3,
+   "profit_factor": 1.19,
    "curve": [
     [
      "2026-06-24",
@@ -1586,8 +1586,8 @@
     ],
     [
      "2027-01-01",
-     107.17,
-     -34.52
+     106.25,
+     -34.82
     ]
    ]
   },
